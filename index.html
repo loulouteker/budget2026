@@ -17,9 +17,9 @@
 <style>
 /* Layout: one-screen phone app — sticky month header, scrolling body, fixed tab bar with a central add button */
 :root{
-  /* Couleurs reprises à l'identique du classeur BUDGET_2026.xlsx */
+  /* Couleurs reprises à l'identique du classeur Excel */
   --bg:#FFFCF3; --card:#FFFFFF; --fg:#000000; --muted:rgba(0,0,0,.58); --line:rgba(0,0,0,.09); --track:rgba(0,0,0,.07);
-  --accent:#8E7CC3; --on-accent:#FFFFFF;           /* RESTE À DÉPENSER */
+  --accent:#8E7CC3; --on-accent:#FFFFFF;           /* SOLDE PRÉVISIONNEL */
   --rev:#6AA84F; --rev-h:#D9EAD3; --rev-s:#E8F6E3;  /* REVENUS */
   --dep:#E06666;                                    /* TOTAL DES DÉPENSES */
   --var-h:#FFF2CC; --var-s:#FFF7DF;                 /* DÉPENSES VARIABLES */
@@ -29,12 +29,11 @@
   --sum-h:#F4CCCC; --sum-s:#FFECEC;                 /* RÉSUMÉ / SUIVI DES OPÉRATIONS */
   --good:#6AA84F; --warn:#F6B26B; --bad:#E06666; --accent-soft:#EEEAF9;
   --font:Calibri,Carlito,"Segoe UI",system-ui,-apple-system,sans-serif;
-  --display:var(--font); --body:var(--font); --mono:var(--font);
   color-scheme:light;
 }
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
-body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;-webkit-tap-highlight-color:transparent;padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;-webkit-tap-highlight-color:transparent;padding-top:env(safe-area-inset-top,0px)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 [hidden]{display:none!important}
@@ -72,6 +71,8 @@ h2 small{font-size:14px;color:var(--muted);font-weight:400}
 .row .name{font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .row .amt{font-size:15px;text-align:right;white-space:nowrap}
 .row .amt b{font-weight:500}.row .amt span{color:var(--muted)}
+.row .wk{grid-column:1/-1;font-size:13.5px;color:var(--muted)}
+.row .wk b{color:var(--fg);font-weight:700}
 .bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--track);overflow:hidden}
 .bar i{display:block;height:100%;border-radius:3px;background:var(--good)}
 .bar i.over{background:var(--bad)}.bar i.near{background:var(--warn)}.bar i.good{background:var(--good)}
@@ -155,22 +156,9 @@ const MONTH_SHEETS=["JANVIER","FÉVRIER","MARS","AVRIL","MAI","JUIN","JUILLET","
 const PARAM="PARAMÈTRES";
 const OBJ="OBJECTIF"; // onglet facultatif : objectifs d'épargne
 const GOAL_FIRST=8,GOAL_LAST=17;
-// Où se trouvent les catégories (onglet PARAMÈTRES) et leur budget (onglets des mois)
 // Catégories : colonne dans PARAMÈTRES, nombre de lignes, première ligne du tableau dans les onglets des mois.
 // La colonne « Prévu » de chaque tableau est retrouvée d'après les titres (voir layoutOf), pour suivre les colonnes ajoutées dans l'Excel.
 const SLOTS={rev:{col:"D",cap:8,mrow:21},fix:{col:"E",cap:32,mrow:21},var:{col:"F",cap:32,mrow:21},ep:{col:"G",cap:8,mrow:33},cr:{col:"H",cap:8,mrow:45}};
-const colLetter=n=>{let s="";while(n>0){const m=(n-1)%26;s=String.fromCharCode(65+m)+s;n=Math.floor((n-1)/26)}return s};
-function layoutOf(wb,sh){
-  wb.layout=wb.layout||{};if(wb.layout[sh])return wb.layout[sh];
-  const C=wb.cells[sh];const txt=a=>{const v=C[a]?.v;return v===null||v===undefined?"":String(v).trim().toUpperCase()};
-  const find=(row,re)=>{for(let c=1;c<=40;c++)if(re.test(txt(colLetter(c)+row)))return c;return null};
-  const prevu=(titleRow,re)=>{const c=find(titleRow,re);if(!c)return null;for(let k=c;k<=c+6;k++)if(/^PR[ÉE]VU$/.test(txt(colLetter(k)+(titleRow+1))))return colLetter(k);return null};
-  const L={rev:prevu(19,/^REVENUS/),fix:prevu(19,/FIXES/),var:prevu(19,/VARIABLES/),ep:prevu(31,/PARGNE/),cr:prevu(43,/CR[ÉE]DITS/)};
-  const tx={};for(let c=1;c<=20;c++){const t=txt(colLetter(c)+56),l=colLetter(c);if(t==="DATE")tx.date=tx.date||l;else if(t==="MONTANT")tx.amt=tx.amt||l;else if(/^CAT[ÉE]GORIE/.test(t))tx.cat=tx.cat||l;else if(t==="NOTES")tx.note=tx.note||l}
-  const miss=[...Object.entries(L).filter(([,v])=>!v).map(([k])=>k),...["date","amt","cat","note"].filter(k=>!tx[k])];
-  if(miss.length)throw new Error(`Onglet ${sh} : je ne retrouve pas tous les tableaux (titres « Prévu », « Date », « Montant »… modifiés ?).`);
-  L.tx=tx;return wb.layout[sh]=L;
-}
 const TX_FIRST=57,TX_LAST=306;
 const XLSX_MIME="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
 
@@ -182,6 +170,7 @@ const EPOCH=Date.UTC(1899,11,30);
 const isoToSerial=iso=>{const [y,m,d]=iso.split("-").map(Number);return Math.round((Date.UTC(y,m-1,d)-EPOCH)/864e5)};
 const serialToISO=n=>{const d=new Date(EPOCH+Math.round(n)*864e5);return `${d.getUTCFullYear()}-${pad(d.getUTCMonth()+1)}-${pad(d.getUTCDate())}`};
 const colNum=c=>{let n=0;for(const ch of c)n=n*26+ch.charCodeAt(0)-64;return n};
+const colLetter=n=>{let s="";while(n>0){const m=(n-1)%26;s=String.fromCharCode(65+m)+s;n=Math.floor((n-1)/26)}return s};
 
 function parseShared(xml){
   const out=[];const re=/<si>([\s\S]*?)<\/si>/g;let m;
@@ -249,13 +238,25 @@ async function openWorkbook(buf){
   if(sheets[OBJ]&&zip.file(sheets[OBJ])){wb.xml[OBJ]=await zip.file(sheets[OBJ]).async("string");wb.cells[OBJ]=parseCells(wb.xml[OBJ],ss)}
   return wb;
 }
-// Valeur d'une cellule ; suit les formules simples du type =SEPTEMBRE!H21 pour rester juste après une modification.
+// Valeur d'une cellule ; suit les formules simples du type =SEPTEMBRE!I21 pour rester juste après une modification.
 function cellVal(wb,sheet,addr,depth=0){
   const c=wb.cells[sheet]?.[addr];if(!c)return null;
   if(c.f&&depth<15){const m=c.f.match(/^'?([^'!]+)'?!\$?([A-Z]+)\$?(\d+)$/);if(m&&wb.cells[m[1]])return cellVal(wb,m[1],m[2]+m[3],depth+1)}
   return c.v;
 }
 const blank=v=>v===null||v===undefined||String(v).trim()==="";
+// Retrouve les colonnes de chaque tableau d'un onglet mensuel d'après les titres (« Dépenses fixes », « Prévu », « Date »…).
+function layoutOf(wb,sh){
+  wb.layout=wb.layout||{};if(wb.layout[sh])return wb.layout[sh];
+  const C=wb.cells[sh];const txt=a=>{const v=C[a]?.v;return v===null||v===undefined?"":String(v).trim().toUpperCase()};
+  const find=(row,re)=>{for(let c=1;c<=40;c++)if(re.test(txt(colLetter(c)+row)))return c;return null};
+  const prevu=(titleRow,re)=>{const c=find(titleRow,re);if(!c)return null;for(let k=c;k<=c+6;k++)if(/^PR[ÉE]VU$/.test(txt(colLetter(k)+(titleRow+1))))return colLetter(k);return null};
+  const L={rev:prevu(19,/^REVENUS/),fix:prevu(19,/FIXES/),var:prevu(19,/VARIABLES/),ep:prevu(31,/PARGNE/),cr:prevu(43,/CR[ÉE]DITS/)};
+  const tx={};for(let c=1;c<=20;c++){const t=txt(colLetter(c)+56),l=colLetter(c);if(t==="DATE")tx.date=tx.date||l;else if(t==="MONTANT")tx.amt=tx.amt||l;else if(/^CAT[ÉE]GORIE/.test(t))tx.cat=tx.cat||l;else if(t==="NOTES")tx.note=tx.note||l}
+  const miss=[...Object.entries(L).filter(([,v])=>!v).map(([k])=>k),...["date","amt","cat","note"].filter(k=>!tx[k])];
+  if(miss.length)throw new Error(`Onglet ${sh} : je ne retrouve pas tous les tableaux (titres « Prévu », « Date », « Montant »… modifiés ?).`);
+  L.tx=tx;return wb.layout[sh]=L;
+}
 function buildModel(wb){
   const P=wb.cells[PARAM];
   const currency=blank(P.B5?.v)?"€":String(P.B5.v).trim();
@@ -276,8 +277,7 @@ function buildModel(wb){
     return {sheet:sh,solde:+cellVal(wb,sh,"D7")||0,b,tx};
   });
   let goals=null,soldeMin=null;
-  const G=wb.cells[OBJ];
-  if(G){
+  if(wb.cells[OBJ]){
     goals=[];
     for(let r=GOAL_FIRST;r<=GOAL_LAST;r++){
       const name=cellVal(wb,OBJ,"A"+r),cat=cellVal(wb,OBJ,"B"+r);
@@ -288,6 +288,15 @@ function buildModel(wb){
     const sm=cellVal(wb,OBJ,"B22");soldeMin=typeof sm==="number"?sm:null;
   }
   return {currency,year,cats,slot,months,goals,soldeMin};
+}
+// Reste par semaine, comme la colonne « Reste / semaine » de l'Excel :
+// (prévu − actuel) ÷ (jours restants du mois ÷ 7), avec au moins une semaine ; 0 si le mois est passé.
+function weeklyLeft(year,m,prevu,actuel,today){
+  const start=Date.UTC(year,m-1,1),end=Date.UTC(year,m,0);
+  const t=Date.UTC(today.getFullYear(),today.getMonth(),today.getDate());
+  const days=Math.max(0,Math.round((end-Math.max(t,start))/864e5)+1);
+  if(days===0)return 0;
+  return Math.round(Math.max(0,(+prevu||0)-actuel)/Math.max(1,days/7)*100)/100;
 }
 function markDirty(wb,sheet,xml){wb.xml[sheet]=xml;wb.cells[sheet]=parseCells(xml,wb.ss);wb.dirty.add(sheet);if(wb.layout)delete wb.layout[sheet]}
 function writeRow(wb,sheet,row,t){
@@ -309,7 +318,7 @@ function opBudget(wb,model,m,cat,value){const sh=MONTH_SHEETS[m-1];const sl=mode
 function needObj(wb){if(!wb.xml[OBJ])throw new Error("Ce fichier n'a pas d'onglet OBJECTIF.")}
 function opGoal(wb,model,row,g){
   needObj(wb);let r=row;
-  if(!r){const C=wb.cells[OBJ];for(let i=GOAL_FIRST;i<=GOAL_LAST;i++){if(blank(cellVal(wb,OBJ,"A"+i))&&blank(cellVal(wb,OBJ,"B"+i))){r=i;break}}if(!r)throw new Error("L'onglet OBJECTIF est plein (10 objectifs).")}
+  if(!r){for(let i=GOAL_FIRST;i<=GOAL_LAST;i++){if(blank(cellVal(wb,OBJ,"A"+i))&&blank(cellVal(wb,OBJ,"B"+i))){r=i;break}}if(!r)throw new Error("L'onglet OBJECTIF est plein (10 objectifs).")}
   let x=wb.xml[OBJ];
   x=setCell(x,"A"+r,g?g.name:null);x=setCell(x,"B"+r,g?g.cat:null);
   x=setCell(x,"C"+r,g&&g.target?g.target:null);x=setCell(x,"D"+r,g&&g.date?isoToSerial(g.date):null);x=setCell(x,"E"+r,g&&g.deja?g.deja:null);
@@ -458,7 +467,7 @@ try{const t=sessionStorage.getItem("budget26.tab");if(t)S.tab=t}catch(e){}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const cur=()=>S.model?.currency||"€";
-const fmt=(v,dec=true)=>{const n=Math.abs(v)<0.005?0:v;return n.toLocaleString("fr-FR",{minimumFractionDigits:dec?2:0,maximumFractionDigits:dec?2:0})+" "+cur()};
+const fmt=(v,dec=true)=>{const n=Math.abs(v)<0.005?0:v;return n.toLocaleString("fr-FR",{minimumFractionDigits:dec?2:0,maximumFractionDigits:dec?2:0})+"\u202f"+cur()};
 const groupOf=c=>{for(const [g] of GROUPS)if((S.model?.cats?.[g]||[]).includes(c))return g;return "var"};
 
 function setModel(model,item){
@@ -483,9 +492,10 @@ function monthCalc(m){
   const M=S.model,mo=M.months[m-1],act={};
   for(const t of mo.tx)act[t.c]=(act[t.c]||0)+t.a;
   const sum=(g,src)=>(M.cats[g]||[]).reduce((s,c)=>s+(+src[c]||0),0);
-  const out={act,mo};
+  const out={act,mo,wk:{}};
   for(const [g] of GROUPS)out[g]={p:sum(g,mo.b),a:sum(g,act)};
   let engaged=0;for(const g of ["fix","var","cr","ep"])for(const c of M.cats[g]||[])engaged+=Math.max(+mo.b[c]||0,act[c]||0);
+  for(const g of ["fix","var"])for(const c of M.cats[g]||[])out.wk[c]=weeklyLeft(M.year,m,mo.b[c],act[c]||0,new Date());
   out.reste=mo.solde+out.rev.a-engaged;out.compte=mo.solde+out.rev.a-out.fix.a-out.var.a-out.cr.a-out.ep.a;out.dep=out.fix.a+out.var.a;
   return out;
 }
@@ -523,7 +533,6 @@ function renderGate(){
     v.innerHTML=`<div class="empty"><b>Ouverture de votre budget…</b>Téléchargement du fichier depuis OneDrive.</div>`;
   }
 }
-
 function fileRow(f){const where=decodeURIComponent((f.parentReference?.path||"").replace(/^\/drive\/root:?\/?/,""))||"OneDrive";
   return `<button class="row" data-id="${esc(f.id)}" data-name="${esc(f.name)}"><div class="name">${esc(f.name)}</div><div class="amt"><span>${esc(where)}</span></div></button>`}
 function bindFiles(v){v.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{S.file={id:b.dataset.id,name:b.dataset.name};LS.set("file",S.file);LS.del("model");S.model=null;S.screen="loading";render();refresh(true)})}
@@ -542,14 +551,15 @@ function browse(id,trail){
     $("#backBtn").onclick=()=>{S.screen="pick";render()};
   }).catch(onError);
 }
-function catRow(c,p,a,g){
+
+function catRow(c,p,a,g,wk){
   const pct=p>0?Math.min(100,a/p*100):(a>0?100:0);
   let cls="";if(g==="rev")cls="good";else if(p>0&&a>p)cls="over";else if(p>0&&a/p>.85)cls="near";else if(p===0&&a>0)cls="over";
-  return `<button class="row" data-cat="${esc(c)}"><div class="name">${esc(c)}</div><div class="amt num"><b>${fmt(a)}</b> <span>/ ${fmt(p,false)}</span></div><div class="bar"><i class="${cls}" style="width:${pct}%"></i></div></button>`;
+  return `<button class="row" data-cat="${esc(c)}"><div class="name">${esc(c)}</div><div class="amt num"><b>${fmt(a)}</b> <span>/ ${fmt(p,false)}</span></div><div class="bar"><i class="${cls}" style="width:${pct}%"></i></div>${wk>0?`<div class="wk">Reste <b class="num">${fmt(wk)}</b> par semaine</div>`:""}</button>`;
 }
 function viewMois(){
   const m=S.m,r=monthCalc(m);$("#title").textContent=MOIS[m-1];
-  let h=`<section class="hero"><div class="lbl">Reste à dépenser</div><div class="big">${fmt(r.reste)}</div><div class="hint">Solde de départ + revenus reçus − budget engagé (prévu ou réel, le plus élevé)</div><div class="hint" style="opacity:1;font-size:15px;margin-top:6px;padding-top:8px;border-top:1px solid rgba(255,255,255,.35)">Reste sur le compte : <b class="num">${fmt(r.compte)}</b></div></section>
+  let h=`<section class="hero"><div class="lbl">Solde prévisionnel</div><div class="big">${fmt(r.reste)}</div><div class="hint">Solde de départ + revenus reçus − (dépenses fixes + variables + épargne + crédits), le plus élevé du prévu ou du réel</div><div class="hint" style="opacity:1;font-size:15px;margin-top:6px;padding-top:8px;border-top:1px solid rgba(255,255,255,.35)">Reste sur le compte : <b class="num">${fmt(r.compte)}</b></div></section>
   <div class="stats">
    <div class="stat"><span class="k" style="color:var(--rev)">Revenus</span><span class="v num">${fmt(r.rev.a)}</span><span class="p num">prévu ${fmt(r.rev.p,false)}</span></div>
    <div class="stat"><span class="k" style="color:var(--dep)">Dépenses</span><span class="v num">${fmt(r.dep)}</span><span class="p num">prévu ${fmt(r.fix.p+r.var.p,false)}</span></div>
@@ -561,10 +571,10 @@ function viewMois(){
     const cats=S.model.cats[g]||[];if(!cats.length)continue;
     const over=g!=="rev"&&r[g].p>0&&r[g].a>r[g].p;
     h+=`<div class="list sec"><div class="sec-h" style="background:var(--${g}-h)">${label.toUpperCase()} <small class="num">${fmt(r[g].a,false)} / ${fmt(r[g].p,false)}${over?' <span class="pill">dépassé</span>':""}</small></div>`;
-    for(const c of cats)h+=catRow(c,+r.mo.b[c]||0,r.act[c]||0,g);
+    for(const c of cats)h+=catRow(c,+r.mo.b[c]||0,r.act[c]||0,g,r.wk[c]||0);
     h+="</div>";
   }
-  h+=`<p class="note">Touchez une catégorie pour modifier son budget prévu dans l'Excel.</p>`;
+  h+=`<p class="note">Touchez une catégorie pour modifier son budget prévu dans l'Excel. « Reste par semaine » répartit ce qu'il reste du budget sur les semaines restantes du mois.</p>`;
   $("#view").innerHTML=h;
   $("#soldeBtn").onclick=()=>openBudget(null);
   $("#view").querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>openBudget(b.dataset.cat));
@@ -587,6 +597,41 @@ function viewOps(){
   $("#view").innerHTML=h;
   $("#view").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>openTx(S.model.months[m-1].tx.find(t=>t.id===b.dataset.id)));
 }
+function goalStats(g){
+  const M=S.model;let year=0;for(const mo of M.months)for(const t of mo.tx)if(g.cat&&t.c===g.cat)year+=t.a;
+  const total=g.deja+year,reste=g.target?Math.max(0,g.target-total):0,prog=g.target?Math.min(1,total/g.target):0;
+  let months=0;if(g.date){const [y,m]=g.date.split("-").map(Number);months=Math.max(0,(y-now.getFullYear())*12+m-(now.getMonth()+1)+1)}
+  const per=(reste===0||!g.date)?0:(months===0?reste:reste/months);
+  return {year,total,reste,prog,months,per};
+}
+function viewObjectifs(){
+  $("#title").textContent="Objectifs";
+  const M=S.model;
+  if(!M.goals){$("#view").innerHTML=`<div class="empty"><b>Pas d'onglet OBJECTIF</b>Votre fichier Excel n'a pas d'onglet « OBJECTIF ». Ajoutez-le dans l'Excel pour suivre vos objectifs d'épargne ici.</div>`;return}
+  const st=M.goals.map(g=>({g,...goalStats(g)}));
+  const tot=st.reduce((a,x)=>({target:a.target+x.g.target,total:a.total+x.total,reste:a.reste+x.reste,per:a.per+x.per}),{target:0,total:0,reste:0,per:0});
+  let h=`<section class="hero"><div class="lbl">Déjà épargné</div><div class="big">${fmt(tot.total)}</div><div class="hint">${tot.target?`sur un objectif total de ${fmt(tot.target,false)} · ${Math.round(tot.total/tot.target*100)} %`:"Fixez un montant cible à vos objectifs pour suivre votre progression"}</div></section>
+  <div class="stats"><div class="stat"><span class="k" style="color:var(--ep)">Reste à épargner</span><span class="v num">${fmt(tot.reste,false)}</span></div><div class="stat"><span class="k" style="color:var(--accent)">À épargner / mois</span><span class="v num">${fmt(tot.per,false)}</span></div></div>`;
+  st.forEach((x,i)=>{
+    const g=x.g,dt=g.date?new Date(g.date+"T12:00:00").toLocaleDateString("fr-FR",{month:"long",year:"numeric"}):null;
+    h+=`<div class="list sec"><div class="sec-h" style="background:var(--ep-h)">${esc(g.name)} <small>${esc(g.cat||"sans catégorie")}</small></div>
+      <button class="row" data-goal="${i}"><div class="name num">${fmt(x.total)}</div><div class="amt num"><span>${g.target?"sur "+fmt(g.target,false):"pas de montant cible"}</span></div>
+      <div class="bar"><i style="width:${x.prog*100}%;background:${x.prog>=1?"var(--good)":"var(--ep)"}"></i></div>
+      <div class="goal-meta">${g.target?(x.reste>0?`Reste ${fmt(x.reste,false)}`:"Objectif atteint"):""}${dt?` · avant ${dt} · ${x.months} mois`:""}${x.per>0?` · <b style="color:var(--fg)">${fmt(x.per,false)} / mois</b>`:""}${g.deja?` · dont ${fmt(g.deja,false)} déjà de côté au 1er janvier`:""}</div></button></div>`;
+  });
+  if(M.goals.length<GOAL_LAST-GOAL_FIRST+1)h+=`<button class="secondary" id="addGoal">+ Ajouter un objectif</button>`;
+  const min=M.soldeMin;
+  h+=`<div class="list sec" style="margin-top:26px"><div class="sec-h" style="background:var(--fix-h)">OBJECTIF DE SOLDE SUR LE COMPTE</div>
+    <button class="row" id="minBtn"><div class="name">Solde minimum souhaité</div><div class="amt num"><b>${min===null?"non défini":fmt(min,false)}</b></div></button>`;
+  MOIS.forEach((nm,i)=>{const r=monthCalc(i+1);const act=r.rev.a+r.fix.a+r.var.a+r.cr.a+r.ep.a!==0;
+    const ok=r.compte>=(min||0);
+    h+=`<div class="row"><div class="name">${nm}</div><div class="amt num"><b>${act?fmt(r.compte):""}</b> ${act?`<span class="pill ${ok?"ok":""}">${ok?"Atteint":"En dessous"}</span>`:`<span class="pill na">—</span>`}</div></div>`});
+  h+=`</div><p class="note">« Déjà épargné » additionne ce que vous aviez de côté au 1er janvier et les versements réels de la catégorie d'épargne liée, dans les 12 mois. Touchez un objectif pour le modifier.</p>`;
+  $("#view").innerHTML=h;
+  $("#view").querySelectorAll("[data-goal]").forEach(b=>b.onclick=()=>openGoal(M.goals[+b.dataset.goal]));
+  if($("#addGoal"))$("#addGoal").onclick=()=>openGoal(null);
+  $("#minBtn").onclick=openSoldeMin;
+}
 function viewAnnee(){
   $("#title").textContent="Année "+S.model.year;
   const rows=MOIS.map((_,i)=>monthCalc(i+1));
@@ -607,7 +652,7 @@ function viewAnnee(){
   <div class="stats"><div class="stat"><span class="k" style="color:var(--rev)">Revenus</span><span class="v num">${fmt(totRev,false)}</span></div><div class="stat"><span class="k" style="color:var(--dep)">Dépenses</span><span class="v num">${fmt(totDep,false)}</span></div><div class="stat"><span class="k" style="color:var(--ep)">Taux d'épargne</span><span class="v num">${taux.toLocaleString("fr-FR",{maximumFractionDigits:1})} %</span></div><div class="stat"><span class="k" style="color:var(--accent)">Moyenne / mois</span><span class="v num">${fmt(totDep/12,false)}</span><span class="p">dépenses</span></div></div>
   <h2>Mois par mois</h2><div class="chart">${svg}<div class="legend"><span><i style="background:var(--rev)"></i>Revenus</span><span><i style="background:var(--dep)"></i>Dépenses + crédits</span></div></div>
   <h2>Par catégorie</h2><div class="list">`;
-  for(const [g,label] of GROUPS)h+=catRow(label,rows.reduce((s,r)=>s+r[g].p,0),rows.reduce((s,r)=>s+r[g].a,0),g).replace("<button","<div").replace(/<\/button>$/,"</div>");
+  for(const [g,label] of GROUPS)h+=catRow(label,rows.reduce((s,r)=>s+r[g].p,0),rows.reduce((s,r)=>s+r[g].a,0),g,0).replace("<button","<div").replace(/<\/button>$/,"</div>");
   h+="</div>";
   const t2={};for(const r of rows)for(const [c,v] of Object.entries(r.act))if(groupOf(c)!=="rev")t2[c]=(t2[c]||0)+v;
   const top10=Object.entries(t2).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,10),all=Object.values(t2).reduce((s,v)=>s+v,0)||1;
@@ -616,75 +661,6 @@ function viewAnnee(){
   top10.forEach(([c,v],i)=>{h+=`<div class="row"><div class="name"><span class="num" style="color:var(--muted)">${i+1}.</span> ${esc(c)}</div><div class="amt num"><b>${fmt(v)}</b> <span>${(v/all*100).toFixed(0)} %</span></div><div class="bar"><i style="width:${v/top10[0][1]*100}%"></i></div></div>`});
   h+="</div>";
   $("#view").innerHTML=h;
-}
-function goalStats(g){
-  const M=S.model;let year=0;for(const mo of M.months)for(const t of mo.tx)if(g.cat&&t.c===g.cat)year+=t.a;
-  const total=g.deja+year,reste=g.target?Math.max(0,g.target-total):0,prog=g.target?Math.min(1,total/g.target):0;
-  let months=0;if(g.date){const [y,m]=g.date.split("-").map(Number);months=Math.max(0,(y-now.getFullYear())*12+m-(now.getMonth()+1)+1)}
-  const per=(reste===0||!g.date)?0:(months===0?reste:reste/months);
-  return {year,total,reste,prog,months,per};
-}
-function viewObjectifs(){
-  $("#title").textContent="Objectifs";
-  const M=S.model;
-  if(!M.goals){$("#view").innerHTML=`<div class="empty"><b>Pas d'onglet OBJECTIF</b>Votre fichier Excel n'a pas d'onglet « OBJECTIF ». Ajoutez-le dans l'Excel pour suivre vos objectifs d'épargne ici.</div>`;return}
-  const st=M.goals.map(g=>({g,...goalStats(g)}));
-  const tot=st.reduce((a,x)=>({target:a.target+x.g.target,total:a.total+x.total,reste:a.reste+x.reste,per:a.per+x.per}),{target:0,total:0,reste:0,per:0});
-  let h=`<section class="hero"><div class="lbl">Déjà épargné</div><div class="big">${fmt(tot.total)}</div><div class="hint">${tot.target?`sur un objectif total de ${fmt(tot.target,false)} · ${Math.round(tot.total/tot.target*100)} %`:"Fixez un montant cible à vos objectifs pour suivre votre progression"}</div></section>
-  <div class="stats"><div class="stat"><span class="k" style="color:var(--ep)">Reste à épargner</span><span class="v num">${fmt(tot.reste,false)}</span></div><div class="stat"><span class="k" style="color:var(--accent)">À épargner / mois</span><span class="v num">${fmt(tot.per,false)}</span></div></div>`;
-  st.forEach((x,i)=>{
-    const g=x.g,dt=g.date?new Date(g.date+"T12:00:00").toLocaleDateString("fr-FR",{month:"long",year:"numeric"}):null;
-    h+=`<div class="list sec"><div class="sec-h" style="background:var(--ep-h)">${esc(g.name)} <small>${esc(g.cat||"sans catégorie")}</small></div>
-      <button class="row" data-goal="${i}"><div class="name num">${fmt(x.total)}</div><div class="amt num"><span>${g.target?"sur "+fmt(g.target,false):"pas de montant cible"}</span></div>
-      <div class="bar"><i class="${x.prog>=1?"good":""}" style="width:${x.prog*100}%;background:${x.prog>=1?"var(--good)":"var(--ep)"}"></i></div>
-      <div class="goal-meta">${g.target?(x.reste>0?`Reste ${fmt(x.reste,false)}`:"Objectif atteint"):""}${dt?` · avant ${dt} · ${x.months} mois`:""}${x.per>0?` · <b style="color:var(--fg)">${fmt(x.per,false)} / mois</b>`:""}${g.deja?` · dont ${fmt(g.deja,false)} déjà de côté au 1er janvier`:""}</div></button></div>`;
-  });
-  if(M.goals.length<GOAL_LAST-GOAL_FIRST+1)h+=`<button class="secondary" id="addGoal">+ Ajouter un objectif</button>`;
-  // solde minimum
-  const min=M.soldeMin;
-  h+=`<div class="list sec" style="margin-top:26px"><div class="sec-h" style="background:var(--fix-h)">OBJECTIF DE SOLDE SUR LE COMPTE</div>
-    <button class="row" id="minBtn"><div class="name">Solde minimum souhaité</div><div class="amt num"><b>${min===null?"non défini":fmt(min,false)}</b></div></button>`;
-  MOIS.forEach((nm,i)=>{const r=monthCalc(i+1);const act=r.rev.a+r.fix.a+r.var.a+r.cr.a+r.ep.a!==0;
-    const ok=r.compte>=(min||0);
-    h+=`<div class="row"><div class="name">${nm}</div><div class="amt num"><b>${act?fmt(r.compte):""}</b> ${act?`<span class="pill ${ok?"ok":""}">${ok?"Atteint":"En dessous"}</span>`:`<span class="pill na">—</span>`}</div></div>`});
-  h+=`</div><p class="note">« Déjà épargné » additionne ce que vous aviez de côté au 1er janvier et les versements réels de la catégorie d'épargne liée, dans les 12 mois. Touchez un objectif pour le modifier.</p>`;
-  $("#view").innerHTML=h;
-  $("#view").querySelectorAll("[data-goal]").forEach(b=>b.onclick=()=>openGoal(M.goals[+b.dataset.goal]));
-  if($("#addGoal"))$("#addGoal").onclick=()=>openGoal(null);
-  $("#minBtn").onclick=openSoldeMin;
-}
-function openGoal(g){
-  const edit=!!g;let cat=g?g.cat:(S.model.cats.ep[0]||"");
-  sheet(`<h3>${edit?"Modifier l'objectif":"Nouvel objectif"}<button type="button" id="cx">Annuler</button></h3>
-   <div class="field"><label for="gName">Objectif</label><input id="gName" placeholder="ex. Voyage au Japon" value="${esc(g?.name||"")}"></div>
-   <div class="grp">Catégorie d'épargne liée</div><div class="chips" id="gCats"></div>
-   <div class="field"><label for="gTarget">Montant cible</label><input id="gTarget" inputmode="decimal" placeholder="0" value="${g&&g.target?String(g.target).replace(".",","):""}"></div>
-   <div class="field"><label for="gDate">Date cible</label><input type="date" id="gDate" value="${esc(g?.date||"")}"></div>
-   <div class="field"><label for="gDeja">Déjà de côté au 1er janv.</label><input id="gDeja" inputmode="decimal" placeholder="0" value="${g&&g.deja?String(g.deja).replace(".",","):""}"></div>
-   <button class="primary" id="gSave">${edit?"Enregistrer dans l'Excel":"Ajouter l'objectif"}</button>
-   ${edit?'<button class="danger" id="gDel">Supprimer cet objectif</button>':""}`);
-  const drawCats=()=>{$("#gCats").innerHTML=(S.model.cats.ep||[]).map(c=>`<button type="button" class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");$("#gCats").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cat=b.dataset.c;drawCats()})};
-  drawCats();$("#cx").onclick=closeSheet;
-  $("#gSave").onclick=async()=>{
-    const name=$("#gName").value.trim(),target=$("#gTarget").value.trim()?parseAmt($("#gTarget").value):0,deja=$("#gDeja").value.trim()?parseAmt($("#gDeja").value):0;
-    if(!name){toast("Donnez un nom à l'objectif.");return}
-    if(!isFinite(target)||!isFinite(deja)){toast("Montant invalide");return}
-    const ng={name,cat,target,date:$("#gDate").value||null,deja};
-    $("#gSave").disabled=true;
-    if(await mutate(edit?"Objectif enregistré":"Objectif ajouté",(wb,model)=>opGoal(wb,model,edit?g.row:null,ng))){closeSheet();render()}else if($("#gSave"))$("#gSave").disabled=false;
-  };
-  if(edit){let armed=false;$("#gDel").onclick=async()=>{if(!armed){armed=true;$("#gDel").textContent="Toucher à nouveau pour supprimer";return}
-    if(await mutate("Objectif supprimé",(wb,model)=>opGoal(wb,model,g.row,null))){closeSheet();render()}}}
-}
-function openSoldeMin(){
-  const v=S.model.soldeMin;
-  sheet(`<h3>Solde minimum<button type="button" id="cx">Annuler</button></h3>
-   <p class="note" style="margin-top:-6px">Montant que vous voulez garder au minimum sur le compte chaque mois.</p>
-   <input class="amount-in num" id="minAmt" inputmode="decimal" value="${v===null?"":String(v).replace(".",",")}" placeholder="0" aria-label="Solde minimum">
-   <button class="primary" id="minSave">Enregistrer dans l'Excel</button>`);
-  $("#cx").onclick=closeSheet;
-  $("#minSave").onclick=async()=>{const x=$("#minAmt").value.trim()?parseAmt($("#minAmt").value):null;if(x!==null&&!isFinite(x)){toast("Montant invalide");return}
-    $("#minSave").disabled=true;if(await mutate("Solde minimum enregistré",(wb,model)=>opSoldeMin(wb,model,x))){closeSheet();render()}else if($("#minSave"))$("#minSave").disabled=false};
 }
 function viewReglages(){
   $("#title").textContent="Réglages";
@@ -704,7 +680,7 @@ function logout(){LS.del("tok");LS.del("model");LS.del("file");S.model=null;S.fi
 // ---------- Fenêtres de saisie ----------
 function closeSheet(){$("#layer").innerHTML=""}
 function sheet(html){$("#layer").innerHTML=`<div class="sheet-bg" id="sbg"><div class="sheet" role="dialog" aria-modal="true"><div class="grab"></div>${html}</div></div>`;$("#sbg").onclick=e=>{if(e.target.id==="sbg")closeSheet()}}
-const parseAmt=v=>{const n=parseFloat(String(v).replace(/[\s €]/g,"").replace(",","."));return isFinite(n)?Math.round(n*100)/100:NaN};
+const parseAmt=v=>{const n=parseFloat(String(v).replace(/[\s\u202f€]/g,"").replace(",","."));return isFinite(n)?Math.round(n*100)/100:NaN};
 
 function openTx(t){
   const edit=!!t;let kind=t?(groupOf(t.c)==="rev"?"in":"out"):"out";let cat=t?.c||"";
@@ -758,6 +734,39 @@ function openBudget(c){
     if(await mutate("Budget enregistré",(wb,model)=>opBudget(wb,model,m,c,v)))closeSheet();else if($("#save"))$("#save").disabled=false;
   };
 }
+function openGoal(g){
+  const edit=!!g;let cat=g?g.cat:(S.model.cats.ep[0]||"");
+  sheet(`<h3>${edit?"Modifier l'objectif":"Nouvel objectif"}<button type="button" id="cx">Annuler</button></h3>
+   <div class="field"><label for="gName">Objectif</label><input id="gName" placeholder="ex. Voyage au Japon" value="${esc(g?.name||"")}"></div>
+   <div class="grp">Catégorie d'épargne liée</div><div class="chips" id="gCats"></div>
+   <div class="field"><label for="gTarget">Montant cible</label><input id="gTarget" inputmode="decimal" placeholder="0" value="${g&&g.target?String(g.target).replace(".",","):""}"></div>
+   <div class="field"><label for="gDate">Date cible</label><input type="date" id="gDate" value="${esc(g?.date||"")}"></div>
+   <div class="field"><label for="gDeja">Déjà de côté au 1er janv.</label><input id="gDeja" inputmode="decimal" placeholder="0" value="${g&&g.deja?String(g.deja).replace(".",","):""}"></div>
+   <button class="primary" id="gSave">${edit?"Enregistrer dans l'Excel":"Ajouter l'objectif"}</button>
+   ${edit?'<button class="danger" id="gDel">Supprimer cet objectif</button>':""}`);
+  const drawCats=()=>{$("#gCats").innerHTML=(S.model.cats.ep||[]).map(c=>`<button type="button" class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");$("#gCats").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cat=b.dataset.c;drawCats()})};
+  drawCats();$("#cx").onclick=closeSheet;
+  $("#gSave").onclick=async()=>{
+    const name=$("#gName").value.trim(),target=$("#gTarget").value.trim()?parseAmt($("#gTarget").value):0,deja=$("#gDeja").value.trim()?parseAmt($("#gDeja").value):0;
+    if(!name){toast("Donnez un nom à l'objectif.");return}
+    if(!isFinite(target)||!isFinite(deja)){toast("Montant invalide");return}
+    const ng={name,cat,target,date:$("#gDate").value||null,deja};
+    $("#gSave").disabled=true;
+    if(await mutate(edit?"Objectif enregistré":"Objectif ajouté",(wb,model)=>opGoal(wb,model,edit?g.row:null,ng))){closeSheet();render()}else if($("#gSave"))$("#gSave").disabled=false;
+  };
+  if(edit){let armed=false;$("#gDel").onclick=async()=>{if(!armed){armed=true;$("#gDel").textContent="Toucher à nouveau pour supprimer";return}
+    if(await mutate("Objectif supprimé",(wb,model)=>opGoal(wb,model,g.row,null))){closeSheet();render()}}}
+}
+function openSoldeMin(){
+  const v=S.model.soldeMin;
+  sheet(`<h3>Solde minimum<button type="button" id="cx">Annuler</button></h3>
+   <p class="note" style="margin-top:-6px">Montant que vous voulez garder au minimum sur le compte chaque mois.</p>
+   <input class="amount-in num" id="minAmt" inputmode="decimal" value="${v===null?"":String(v).replace(".",",")}" placeholder="0" aria-label="Solde minimum">
+   <button class="primary" id="minSave">Enregistrer dans l'Excel</button>`);
+  $("#cx").onclick=closeSheet;
+  $("#minSave").onclick=async()=>{const x=$("#minAmt").value.trim()?parseAmt($("#minAmt").value):null;if(x!==null&&!isFinite(x)){toast("Montant invalide");return}
+    $("#minSave").disabled=true;if(await mutate("Solde minimum enregistré",(wb,model)=>opSoldeMin(wb,model,x))){closeSheet();render()}else if($("#minSave"))$("#minSave").disabled=false};
+}
 let tt;function toast(msg,ms=2400){clearTimeout(tt);let el=$(".toast");if(!el){el=document.createElement("div");el.className="toast";el.setAttribute("role","status");document.body.appendChild(el)}el.textContent=msg;tt=setTimeout(()=>el.remove(),ms)}
 
 // ---------- Démarrage ----------
@@ -773,6 +782,8 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
   try{await handleRedirect()}catch(e){S.screen="login";render();toast(e.message,6000);return}
   if(!LS.get("tok")){S.screen="login";render();return}
   if(!S.file){S.screen="pick";render();return}
+  // Un modèle gardé en mémoire par une ancienne version de l'app est relu proprement depuis OneDrive
+  if(S.model&&S.model.slot&&Object.values(S.model.slot).some(s=>s.addr))S.model=null;
   if(S.model){S.screen="app";setStatus("ok");render()}else{S.screen="loading";render()}
   refresh(true);
 })();
