@@ -63,6 +63,9 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--tint);outline-o
 .cat-ic svg{width:19px;height:19px}
 .cat-ic.plain{background:none;width:30px}
 .cat-ic.plain svg{width:22px;height:22px}
+.sec-h{display:flex;align-items:center;gap:10px;padding:24px 20px 8px}
+.sec-h>b{flex:1;font-size:19px;font-weight:700;letter-spacing:.2px}
+.sec-h>span{font-size:15px;white-space:nowrap}
 .ring-card{padding:22px 20px 20px;display:flex;flex-direction:column;align-items:center}
 .ring{position:relative;width:196px;height:196px}
 .ring svg{transform:rotate(-90deg)}
@@ -108,6 +111,7 @@ nav.tabs .add{width:60px;height:60px;margin:-20px auto 0;border-radius:50%;backg
 .sh-h .r:disabled{color:var(--ter)}
 .amount-in{display:block;width:100%;font-family:var(--f);font-size:44px;font-weight:700;letter-spacing:-1px;text-align:center;border:0;background:transparent;color:var(--label);padding:4px 16px 0;outline:none;font-variant-numeric:tabular-nums}
 .amount-in::placeholder{color:var(--ter)}
+.amount-in:focus-visible,.note-in:focus-visible,.search input:focus-visible{outline:none}
 .under{font-size:13px;color:var(--sec);text-align:center;min-height:18px}
 .pills{display:flex;justify-content:center;gap:8px;margin-top:8px;flex-wrap:wrap;padding:0 16px}
 .pillbtn{position:relative;background:var(--fill);border-radius:8px;padding:5px 11px;font-size:15px;color:#3C3C43}
@@ -136,6 +140,43 @@ nav.tabs .add{width:60px;height:60px;margin:-20px auto 0;border-radius:50%;backg
 .chart svg{display:block;width:100%;height:auto}
 .legend{display:flex;gap:16px;font-size:13px;color:var(--sec);margin-top:6px}
 .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+
+/* Réactivité : retour visuel immédiat au toucher, pas de zoom intempestif, tailles adaptées à l'écran */
+html{-webkit-text-size-adjust:100%}
+button,input,label{touch-action:manipulation}
+.li,.chip,.secondary,.danger,.primary,.nav .btn,.nav .back,.pop button,.seg button,.sh-h button,[data-month],nav.tabs button,.pillbtn{transition:transform .12s ease,opacity .12s ease,background-color .12s ease}
+button.li:active,.pop button:active{background:#E5E5EA}
+.chip:active{transform:scale(.92)}
+.primary:active,.secondary:active,.danger:active,.nav .btn:active{transform:scale(.97);opacity:.85}
+.nav .back:active,.sh-h button:active,[data-month]:active,nav.tabs button:active{opacity:.45}
+nav.tabs .add:active{transform:scale(.92)}
+.spin{display:inline-block;width:18px;height:18px;border:2.2px solid rgba(28,77,141,.25);border-top-color:var(--tint);border-radius:50%;animation:sp .7s linear infinite;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.spin{animation-duration:1.6s}}
+.search input,.field input,.field-in{font-size:max(16px,1em)}
+.note-in{font-size:16px}
+body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.sheet{max-height:94dvh}
+/* Petits iPhone (SE, mini) */
+@media (max-width:360px){
+ .large{font-size:30px;line-height:36px}
+ .ring{width:168px;height:168px}.ring svg{width:168px;height:168px}
+ .ring .in b{font-size:26px}
+ .amount-in{font-size:38px}
+ .chip .cat-ic{width:40px;height:40px}.chip span{font-size:10px}
+ .hdr{padding-left:24px;padding-right:24px}
+ .dots12 i{width:17px;height:17px;font-size:10px}
+}
+/* iPad et ordinateur : contenu plus large, centré */
+@media (min-width:700px){
+ .app,.sheet,nav.tabs .in{max-width:680px}
+ .grid{grid-template-columns:repeat(6,1fr)}
+ .ring{width:220px;height:220px}.ring svg{width:220px;height:220px}
+ .sheet{border-radius:14px 14px 0 0}
+}
+@media (min-width:700px) and (min-height:700px){
+ .sheet-bg{align-items:center}.sheet{border-radius:14px;max-height:88dvh}
+}
 </style>
 </head>
 <body>
@@ -607,7 +648,16 @@ function monthMenu(anchor){
 // ---------- Aperçu ----------
 function ring(pct,size=196,stroke=22){
   const r=(size-stroke)/2,c=2*Math.PI*r,p=Math.max(0,Math.min(pct,1));
-  return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" aria-hidden="true"><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="#E6EEF5" stroke-width="${stroke}"/>${p>0?`<circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="#1C4D8D" stroke-width="${stroke}" stroke-linecap="round" stroke-dasharray="${c*p} ${c}"/>`:""}</svg>`;
+  return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" aria-hidden="true" style="width:100%;height:100%"><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="#E6EEF5" stroke-width="${stroke}"/>${p>0?`<circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="#1C4D8D" stroke-width="${stroke}" stroke-linecap="round" stroke-dasharray="${c*p} ${c}"/>`:""}</svg>`;
+}
+function catRowsHTML(g,r){
+  let h="";
+  for(const c of S.model.cats[g]||[]){
+    const p=+r.mo.b[c]||0,a=r.act[c]||0,o=isOver(g,p,a),w=r.wk[c]||0;
+    const pc=p>0?Math.min(1,a/p):(a>0?1:0);
+    h+=`<button class="li" data-cat="${esc(c)}">${catIcon(c,g,true)}<div class="t"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><b>${esc(nice(c))}</b><span class="mono${o?" over-t":""}" style="font-size:15px;white-space:nowrap">${fmt(a,false)} <span style="color:var(--sec);font-weight:400">/ ${fmt(p,false)}</span></span></div><div class="bar"><i class="${o?"over":""}" style="width:${pc*100}%"></i></div>${w>0?`<small>Encore ${fmt(w)} par semaine</small>`:""}</div></button>`;
+  }
+  return h;
 }
 function viewMois(){
   const m=S.m,r=monthCalc(m);
@@ -617,16 +667,17 @@ function viewMois(){
   <div class="card ring-card"><div class="ring">${ring(pct)}<div class="in"><span>Solde prévisionnel</span><b class="mono${r.reste<0?" over-t":""}">${fmt(r.reste)}</b></div></div>
    <div class="split"><span>Sur le compte</span><b class="mono">${fmt(r.compte,false)}</b></div></div>
   <div class="hdr">Ce mois-ci</div><div class="card">
-   <button class="li" id="soldeBtn">${sq("solde")}<div class="t"><b>Solde du mois précédent</b><small>${m>1?"reporté de "+MOIS[m-2].toLowerCase():"solde de départ"}</small></div><span class="v mono">${fmt(r.mo.solde,false)}</span><span class="chev">›</span></button>`;
-  for(const [g,label] of [["rev","Revenus"],...ORDER]){
+   <button class="li" id="soldeBtn">${sq("solde")}<div class="t"><b>Solde du mois précédent</b><small>${m>1?"reporté de "+MOIS[m-2].toLowerCase():"solde de départ"}</small></div><span class="v mono">${fmt(r.mo.solde,false)}</span><span class="chev">›</span></button></div>`;
+  // Toutes les rubriques à la suite, avec leurs catégories et leurs jauges
+  for(const [g,label] of [...ORDER,["rev","Revenus"]]){
     if(!(S.model.cats[g]||[]).length)continue;
-    const over=isOver(g,r[g].p,r[g].a);
-    h+=`<button class="li" data-group="${g}">${sq(g)}<div class="t"><b>${label}</b><small class="mono">sur ${fmt(r[g].p,false)}</small></div><span class="v mono${over?" over-t":""}" style="font-weight:600">${fmt(r[g].a,false)}</span><span class="chev">›</span></button>`;
+    const x=r[g],over=isOver(g,x.p,x.a);
+    h+=`<div class="sec-h">${sq(g)}<b>${label}</b><span class="mono"><b class="${over?"over-t":""}">${fmt(x.a,false)}</b> <span style="color:var(--sec)">/ ${fmt(x.p,false)}</span></span></div><div class="card">${catRowsHTML(g,r)}</div>`;
   }
-  h+=`</div>`;
+  h+=`<p class="note">Touchez une catégorie pour modifier son budget prévu dans l'Excel.</p>`;
   $("#view").innerHTML=h;setStatus(S.stat.kind,S.stat.text);
   $("#soldeBtn").onclick=()=>openBudget(null);
-  $("#view").querySelectorAll("[data-group]").forEach(b=>b.onclick=()=>{S.detail=b.dataset.group;scrollTo(0,0);render()});
+  $("#view").querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>openBudget(b.dataset.cat));
 }
 function viewDetail(){
   const m=S.m,g=S.detail,r=monthCalc(m),x=r[g],over=isOver(g,x.p,x.a),dl=daysLeft(m);
@@ -769,6 +820,8 @@ function sheet(title,action,body){
   $("#layer").innerHTML=`<div class="sheet-bg" id="sbg"><div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="grab"></div><div class="sh-h"><button type="button" class="l" id="cx">Annuler</button><b>${esc(title)}</b><button type="button" class="r" id="ok">${esc(action)}</button></div>${body}</div></div>`;
   $("#sbg").onclick=e=>{if(e.target.id==="sbg")closeSheet()};$("#cx").onclick=closeSheet;
 }
+const busy=b=>{if(!b)return;b.disabled=true;b.dataset.l=b.textContent;b.innerHTML='<span class="spin" aria-label="Enregistrement"></span>'};
+const unbusy=b=>{if(!b)return;if(b.dataset.l)b.textContent=b.dataset.l;b.disabled=false};
 const parseAmt=v=>{const n=parseFloat(String(v).replace(/[\s\u202f€]/g,"").replace(",","."));return isFinite(n)?Math.round(n*100)/100:NaN};
 const dateLabel=iso=>{const d=new Date(iso+"T12:00:00"),t=new Date();const same=d.toDateString()===t.toDateString();return (same?"Aujourd'hui, ":"")+d.toLocaleDateString("fr-FR",same?{day:"numeric",month:"short"}:{weekday:"short",day:"numeric",month:"short"})};
 // Ordre des catégories de dépenses fixes : Courses d'abord
@@ -808,9 +861,9 @@ function openTx(t){
   if(!edit)setTimeout(()=>$("#amt")?.focus(),250);
   $("#ok").onclick=async()=>{
     const d={d:date||def,a:parseAmt($("#amt").value),c:cat,n:$("#nt").value.trim()};
-    $("#ok").disabled=true;
+    busy($("#ok"));
     const ok=await mutate(edit?"Modifié dans l'Excel":"Ajouté dans l'Excel",(wb,model)=>edit?opEdit(wb,model,t,d):opAdd(wb,model,d));
-    if(ok){S.m=+d.d.split("-")[1];closeSheet();render()}else if($("#ok"))check();
+    if(ok){S.m=+d.d.split("-")[1];closeSheet();render()}else if($("#ok")){unbusy($("#ok"));check()}
   };
   if(edit){let armed=false;$("#del").onclick=async()=>{
     if(!armed){armed=true;$("#del").textContent="Toucher à nouveau pour supprimer";return}
@@ -828,8 +881,8 @@ function openBudget(c){
    <p class="note" style="text-align:center">${isSolde?"Montant reporté du mois précédent sur le compte.":"Budget prévu pour ce mois. Les mois suivants qui reprennent ce budget dans l'Excel suivront automatiquement."}</p>`);
   $("#ok").onclick=async()=>{
     const v=parseAmt($("#amt").value);if(!isFinite(v)){toast("Montant invalide");return}
-    $("#ok").disabled=true;
-    if(await mutate("Enregistré dans l'Excel",(wb,model)=>opBudget(wb,model,m,c,v)))closeSheet();else if($("#ok"))$("#ok").disabled=false;
+    busy($("#ok"));
+    if(await mutate("Enregistré dans l'Excel",(wb,model)=>opBudget(wb,model,m,c,v)))closeSheet();else unbusy($("#ok"));
   };
 }
 function openGoal(g){
@@ -850,8 +903,8 @@ function openGoal(g){
     if(!name){toast("Donnez un nom à l'objectif.");return}
     if(!isFinite(target)||!isFinite(deja)){toast("Montant invalide");return}
     const ng={name,cat,target,date:$("#gDate").value||null,deja};
-    $("#ok").disabled=true;
-    if(await mutate(edit?"Objectif enregistré":"Objectif ajouté",(wb,model)=>opGoal(wb,model,edit?g.row:null,ng))){closeSheet();render()}else if($("#ok"))$("#ok").disabled=false;
+    busy($("#ok"));
+    if(await mutate(edit?"Objectif enregistré":"Objectif ajouté",(wb,model)=>opGoal(wb,model,edit?g.row:null,ng))){closeSheet();render()}else unbusy($("#ok"));
   };
   if(edit){let armed=false;$("#gDel").onclick=async()=>{if(!armed){armed=true;$("#gDel").textContent="Toucher à nouveau pour supprimer";return}
     if(await mutate("Objectif supprimé",(wb,model)=>opGoal(wb,model,g.row,null))){closeSheet();render()}}}
@@ -862,7 +915,7 @@ function openSoldeMin(){
    <p class="under" style="margin-top:16px">Montant à garder au minimum sur le compte chaque mois</p>
    <input class="amount-in" id="minAmt" inputmode="decimal" value="${v===null?"":String(v).replace(".",",")}" placeholder="0" aria-label="Solde minimum">`);
   $("#ok").onclick=async()=>{const x=$("#minAmt").value.trim()?parseAmt($("#minAmt").value):null;if(x!==null&&!isFinite(x)){toast("Montant invalide");return}
-    $("#ok").disabled=true;if(await mutate("Solde minimum enregistré",(wb,model)=>opSoldeMin(wb,model,x))){closeSheet();render()}else if($("#ok"))$("#ok").disabled=false};
+    busy($("#ok"));if(await mutate("Solde minimum enregistré",(wb,model)=>opSoldeMin(wb,model,x))){closeSheet();render()}else unbusy($("#ok"))};
 }
 let tt;function toast(msg,ms=2400){clearTimeout(tt);let el=$(".toast");if(!el){el=document.createElement("div");el.className="toast";el.setAttribute("role","status");document.body.appendChild(el)}el.textContent=msg;tt=setTimeout(()=>el.remove(),ms)}
 
