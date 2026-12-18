@@ -1,5 +1,12 @@
-// Collez entre les guillemets l'« ID d'application (client) » obtenu dans le portail Azure.
-// Exemple : clientId: "1a2b3c4d-1111-2222-3333-444455556666"
-window.BUDGET_CONFIG = {
-  clientId: "b1eefc97-454b-4c69-bdef-b1f63415ef82"
+// ─────────────────────────────────────────────────────────────
+//  CONFIGURATION — à remplir une seule fois (voir README.md)
+// ─────────────────────────────────────────────────────────────
+// Colle ici l'« ID d'application (client) » obtenu sur portal.azure.com.
+// Tant qu'il est vide, l'appli fonctionne quand même, mais les données
+// restent uniquement dans ce navigateur (pas de synchronisation OneDrive).
+window.APP_CONFIG = {
+  clientId: "f971e5e5-26a5-404d-b2aa-285bb12e285d",
+
+  // Nom du fichier créé dans OneDrive (dossier « Applications/<nom de l'appli> »)
+  fichierOneDrive: "menu-de-la-semaine.json",
 };

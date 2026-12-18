@@ -1,0 +1,9362 @@
+{
+ "recettes": [
+  {
+   "id": "poisson-blanc-au-citron-puree-carotte-co",
+   "nom": "Poisson blanc au citron & purée carotte-courgette-fenouil",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 15,
+   "cuisson": 20,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Poisson blanc (cabillaud, colin, lieu)",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 8
+    },
+    {
+     "produit": "Carotte",
+     "qte": 3,
+     "unite": "pièce",
+     "prix": 0.66
+    },
+    {
+     "produit": "Courgette",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.9
+    },
+    {
+     "produit": "Fenouil",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 1.35
+    },
+    {
+     "produit": "Citron",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.6
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0.44
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    },
+    {
+     "produit": "Herbes aromatiques (persil, thym, romarin, aneth)",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.25
+    }
+   ],
+   "etapes": [
+    "PURÉE — Éplucher les carottes et la courgette, couper en morceaux.",
+    "Nettoyer le fenouil et le couper grossièrement.",
+    "Cuire les légumes à la vapeur ou à l’eau (environ 15-20 min).",
+    "Égoutter et mixer avec un filet d’huile, sel, poivre. Réserver au chaud.",
+    "POISSON — Presser le citron, prélever un peu de zeste.",
+    "Faire chauffer l’huile dans une poêle.",
+    "Cuire les filets 2-3 min de chaque côté (selon épaisseur), arroser de jus de citron en fin de cuisson, ajouter les herbes fraîches (persil, thym ou aneth)."
+   ]
+  },
+  {
+   "id": "blanc-de-poulet-marine-au-sirop-derable-",
+   "nom": "Blanc de poulet mariné au sirop d’érable & poêlée de légumes au lait de coco",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 25,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Blanc de poulet",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 5
+    },
+    {
+     "produit": "Oignon ou poireau",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.6
+    },
+    {
+     "produit": "Carotte",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.22
+    },
+    {
+     "produit": "Courgette",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.9
+    },
+    {
+     "produit": "Brocoli",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 2.5
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 20,
+     "unite": "cl",
+     "prix": 1.2
+    },
+    {
+     "produit": "Sirop d’érable",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.48
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.3
+    },
+    {
+     "produit": "Herbes aromatiques (persil, thym, romarin, aneth)",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.25
+    },
+    {
+     "produit": "Curcuma / gingembre",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0.15
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.22
+    },
+    {
+     "produit": "Huile de coco",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.24
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "MARINADE (au moins 30 min, idéalement 2 h) — Dans un bol, mélanger sirop d’érable, huile d’olive, citron, sel, poivre et herbes.",
+    "Déposer les blancs de poulet, bien enrober, couvrir et réserver au frais.",
+    "LÉGUMES — Laver et couper les légumes en petits morceaux.",
+    "Faire chauffer l’huile de coco dans une poêle.",
+    "Faire revenir l’oignon ou le poireau, puis ajouter les autres légumes (brocoli, carotte, courgette).",
+    "Ajouter sel, épices, et verser le lait de coco. Laisser mijoter 10 à 12 min à feu doux.",
+    "POULET — Faire chauffer une poêle, y cuire le poulet avec sa marinade jusqu’à belle caramélisation (environ 5 à 7 min de chaque côté, selon l’épaisseur)."
+   ]
+  },
+  {
+   "id": "salade-tiede-de-poisson-legumes-vapeur-c",
+   "nom": "Salade tiède de poisson & légumes vapeur + choucroute",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 15,
+   "cuisson": 15,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Poisson blanc (cabillaud, colin, lieu)",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 8
+    },
+    {
+     "produit": "Carotte",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0.22
+    },
+    {
+     "produit": "Brocoli",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0.5
+    },
+    {
+     "produit": "Courgette",
+     "qte": 80,
+     "unite": "g",
+     "prix": 0.28
+    },
+    {
+     "produit": "Choucroute cuite",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0.8
+    },
+    {
+     "produit": "Herbes aromatiques (persil, thym, romarin, aneth)",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.25
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.3
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.22
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "POISSON — Pocher ou cuire à la vapeur les filets (150-180 g chacun), environ 6-8 min selon l’épaisseur.",
+    "Arroser d’un filet de jus de citron et parsemer de zestes, sel, poivre et herbes.",
+    "LÉGUMES — Éplucher et couper les légumes en morceaux.",
+    "Cuire à la vapeur 10-15 min jusqu’à ce qu’ils soient tendres mais encore un peu croquants.",
+    "ASSAISONNEMENT — Mélanger l’huile d’olive avec le jus de citron, une pincée de sel et un peu de zeste.",
+    "Servir avec la choucroute."
+   ]
+  },
+  {
+   "id": "dinde-marinee-aux-herbes-puree-navet-car",
+   "nom": "Dinde marinée aux herbes & purée navet-carotte",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 20,
+   "portions": 2,
+   "saison": "Hiver",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Escalope de dinde",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 4.2
+    },
+    {
+     "produit": "Carotte",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0.44
+    },
+    {
+     "produit": "Navet",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0.9
+    },
+    {
+     "produit": "Ail",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.08
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.3
+    },
+    {
+     "produit": "Herbes aromatiques (persil, thym, romarin, aneth)",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.25
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0.44
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "MARINADE (min. 30 min) — Mélanger l’huile, le citron, les herbes, l’ail haché, sel, poivre.",
+    "Couper la dinde en morceaux, les enrober, couvrir et réserver au frais.",
+    "PURÉE — Éplucher et couper les carottes et les navets.",
+    "Cuire à la vapeur ou à l’eau jusqu’à tendreté (15-20 min).",
+    "Mixer ou écraser avec l’huile, sel et épices si souhaité. Réserver au chaud.",
+    "BROCHETTES — Monter les morceaux de dinde sur des pics.",
+    "Faire griller à la poêle, au four ou au barbecue jusqu’à cuisson complète (10-12 min en tournant régulièrement)."
+   ]
+  },
+  {
+   "id": "poelee-aip-express-au-buf-legumes-dhiver",
+   "nom": "Poêlée AIP express au bœuf & légumes d’hiver",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 10,
+   "cuisson": 15,
+   "portions": 2,
+   "saison": "Hiver",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Bœuf (rumsteck, faux-filet, bavette ou haché)",
+     "qte": 300,
+     "unite": "g",
+     "prix": 6.6
+    },
+    {
+     "produit": "Carotte",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0.44
+    },
+    {
+     "produit": "Panais ou navet",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.7
+    },
+    {
+     "produit": "Poireau",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 1
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.7
+    },
+    {
+     "produit": "Curcuma / gingembre",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0.15
+    },
+    {
+     "produit": "Herbes aromatiques (persil, thym, romarin, aneth)",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.25
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0.44
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "Couper les carottes, le panais (ou navet) et la patate douce en petits dés.",
+    "Les faire revenir dans une grande poêle avec 1 c. à s. d’huile et un fond d’eau, 10-12 min, couvercle fermé.",
+    "Ajouter le poireau émincé, cuire 3 min.",
+    "Pousser les légumes sur le côté, ajouter l’huile restante et saisir le bœuf 2-4 min selon la cuisson désirée (300-350 g).",
+    "Ajouter curcuma, gingembre, sel et herbes (thym ou persil). Mélanger et servir chaud."
+   ]
+  },
+  {
+   "id": "la-salade-de-jennifer-aniston",
+   "nom": "La salade de Jennifer Aniston",
+   "categorie": "Soupes et salades",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Boulgour",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0.6
+    },
+    {
+     "produit": "Concombre",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.5
+    },
+    {
+     "produit": "Oignon rouge",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.25
+    },
+    {
+     "produit": "Pois chiches cuits",
+     "qte": 200,
+     "unite": "g",
+     "prix": 1.2
+    },
+    {
+     "produit": "Œufs durs",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0.8
+    },
+    {
+     "produit": "Feta",
+     "qte": 100,
+     "unite": "g",
+     "prix": 1.75
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.3
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0.44
+    },
+    {
+     "produit": "Miel",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0.13
+    },
+    {
+     "produit": "Menthe / origan",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.25
+    }
+   ],
+   "etapes": []
+  },
+  {
+   "id": "la-salade-halloumi",
+   "nom": "La salade Halloumi",
+   "categorie": "Soupes et salades",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Carotte",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.22
+    },
+    {
+     "produit": "Betterave cuite",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.7
+    },
+    {
+     "produit": "Concombre",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.5
+    },
+    {
+     "produit": "Halloumi",
+     "qte": 200,
+     "unite": "g",
+     "prix": 3.6
+    },
+    {
+     "produit": "Grenade",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 1.25
+    },
+    {
+     "produit": "Oignon rouge",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.25
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.5,
+     "unite": "bouquet",
+     "prix": 0.75
+    },
+    {
+     "produit": "Vinaigre de cidre",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.08
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0.44
+    }
+   ],
+   "etapes": []
+  },
+  {
+   "id": "poulet-courgettes-lentilles-et-riz",
+   "nom": "Poulet courgettes, lentilles et riz",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Lentilles",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0.5
+    },
+    {
+     "produit": "Riz",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0.3
+    },
+    {
+     "produit": "Blanc de poulet",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 5
+    },
+    {
+     "produit": "Courgette",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.9
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.22
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "Cuire les lentilles et le riz au rice cooker.",
+    "Couper le poulet et les courgettes, les cuire à la poêle avec l’huile.",
+    "Saler et servir ensemble."
+   ]
+  },
+  {
+   "id": "steak-hache-haricots-verts-et-riz",
+   "nom": "Steak haché, haricots verts et riz",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Steak haché",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 3.8
+    },
+    {
+     "produit": "Haricots verts",
+     "qte": 300,
+     "unite": "g",
+     "prix": 1.5
+    },
+    {
+     "produit": "Riz",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0.3
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "Cuire le riz.",
+    "Cuire les haricots verts (vapeur ou eau).",
+    "Cuire les steaks hachés à la poêle."
+   ]
+  },
+  {
+   "id": "poulet-marine-brocoli-carotte-et-riz",
+   "nom": "Poulet mariné, brocoli, carotte et riz",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Blanc de poulet",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 5
+    },
+    {
+     "produit": "Brocoli",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 2.5
+    },
+    {
+     "produit": "Carotte",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.22
+    },
+    {
+     "produit": "Riz",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0.3
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.22
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "Faire mariner le poulet.",
+    "Cuire le riz ; cuire le brocoli et la carotte.",
+    "Cuire le poulet à la poêle.",
+    "VARIANTE — remplacer brocoli, carotte et riz par patate douce + épinards."
+   ]
+  },
+  {
+   "id": "poisson-poireaux-et-courgette",
+   "nom": "Poisson, poireaux et courgette",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Poisson blanc (cabillaud, colin, lieu)",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 8
+    },
+    {
+     "produit": "Poireau",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 1
+    },
+    {
+     "produit": "Courgette",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.9
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0.22
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0.01
+    }
+   ],
+   "etapes": [
+    "Émincer les poireaux et la courgette, les faire revenir à la poêle.",
+    "Cuire le poisson."
+   ]
+  },
+  {
+   "id": "bowl-patate-douce",
+   "nom": "Bowl patate douce",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Patate douce",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 1.4
+    },
+    {
+     "produit": "Fromage râpé",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0.7
+    },
+    {
+     "produit": "Viande hachée",
+     "qte": 250,
+     "unite": "g",
+     "prix": 3.5
+    },
+    {
+     "produit": "Tomate",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.5
+    },
+    {
+     "produit": "Concombre",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.5
+    },
+    {
+     "produit": "Oignon rouge",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0.25
+    },
+    {
+     "produit": "Avocat",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 1.2
+    }
+   ],
+   "etapes": [
+    "Rôtir la patate douce coupée en deux, face contre la plaque.",
+    "En faire une purée et ajouter le fromage râpé.",
+    "Cuire la viande hachée.",
+    "Couper en dés la tomate, le concombre et l’oignon rouge.",
+    "Ajouter l’avocat et assembler le bowl."
+   ]
+  },
+  {
+   "id": "quiche-lorraine",
+   "nom": "Quiche lorraine",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [],
+   "etapes": []
+  },
+  {
+   "id": "cookies",
+   "nom": "Cookies",
+   "categorie": "Desserts",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [],
+   "etapes": []
+  },
+  {
+   "id": "frites-de-patates-douces",
+   "nom": "Frites de patates douces",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": null,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Patate douce",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 2.8
+    },
+    {
+     "produit": "Blanc d’œuf",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0.4
+    }
+   ],
+   "etapes": [
+    "Couper les patates douces en frites.",
+    "Les enrober de blanc d’œuf (marinade).",
+    "Cuire au four jusqu’à ce qu’elles soient dorées."
+   ]
+  },
+  {
+   "id": "soupe-au-fromage",
+   "nom": "Soupe au fromage",
+   "categorie": "Soupes et salades",
+   "anti": false,
+   "prep": 5,
+   "cuisson": 5,
+   "portions": 2,
+   "saison": "Hiver",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Soupe",
+     "qte": 1,
+     "unite": "L",
+     "prix": 3.5
+    },
+    {
+     "produit": "Comté",
+     "qte": 250,
+     "unite": "g",
+     "prix": 4.49
+    }
+   ],
+   "etapes": []
+  },
+  {
+   "id": "mat-pancakes",
+   "nom": "Mat Pancakes",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Farine de sarrasin",
+     "qte": 40,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 8.3,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poudre à lever",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 17,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger la farine de sarrasin, le sel, le miel et la poudre à lever.",
+    "Incorporer le lait de coco petit à petit en fouettant jusqu’à une pâte lisse.",
+    "Laisser reposer la pâte 2 h.",
+    "Cuire de petites louches de pâte dans une poêle huilée (feu vif puis moyen), 2 à 4 min, surtout d’un côté.",
+    "Servir avec des myrtilles et un peu de miel."
+   ]
+  },
+  {
+   "id": "mat-pancakes-royal",
+   "nom": "Mat Pancakes Royal",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 13,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Farine de sarrasin",
+     "qte": 90,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Farine de manioc",
+     "qte": 30,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 25,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Poudre à lever",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Avocat",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de colza",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger les farines (3/4 sarrasin, 1/4 manioc), le sel, le miel et la poudre à lever.",
+    "Ajouter le lait de coco progressivement jusqu’à une pâte lisse ; laisser reposer 2 h.",
+    "Cuire les pancakes environ 3 min dans une poêle huilée.",
+    "Guacamole : mixer la chair d’avocat avec sel, poivre, curcuma, un filet d’huile et de citron.",
+    "Tartiner les pancakes de guacamole."
+   ]
+  },
+  {
+   "id": "marmelade-mat-pancakes",
+   "nom": "Marmelade & Mat Pancakes",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vanille",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Noix de muscade",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poire",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pomme",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 20,
+     "unite": "g",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Chauffer un verre d’eau à feu doux dans une casserole.",
+    "Ajouter citron, vanille et épices ; mélanger.",
+    "Éplucher et couper poires et pommes en petits dés, les ajouter.",
+    "Laisser mijoter 20 min à feu doux ; ajouter les myrtilles 5 min avant la fin.",
+    "Servir tiède, idéal avec des pancakes."
+   ]
+  },
+  {
+   "id": "mat-banana-pancakes",
+   "nom": "Mat Banana Pancakes",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Farine de sarrasin",
+     "qte": 30,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Farine de manioc",
+     "qte": 10,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 8.3,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Cacao",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Banane",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poudre à lever",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger les farines, le sel, le miel, la banane écrasée, la cannelle, le cacao et la poudre à lever.",
+    "Ajouter le lait de coco progressivement jusqu’à une pâte lisse.",
+    "Laisser reposer 2 h.",
+    "Cuire de petites louches de pâte 2 à 4 min dans une poêle huilée.",
+    "Servir avec des myrtilles et un peu de miel."
+   ]
+  },
+  {
+   "id": "smoothie-supra",
+   "nom": "Smoothie Supra",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Pomme",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Banane",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poire",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 10,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 20,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Jus d’orange",
+     "qte": 20,
+     "unite": "cl",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mettre tous les ingrédients dans un mixeur.",
+    "Mixer jusqu’à une texture bien lisse."
+   ]
+  },
+  {
+   "id": "smoothie-mamba",
+   "nom": "Smoothie Mamba",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Orange",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Banane",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Framboises",
+     "qte": 40,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 45,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Piment de Cayenne",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mettre tous les ingrédients dans un mixeur.",
+    "Mixer jusqu’à une texture bien lisse."
+   ]
+  },
+  {
+   "id": "smoothie-matinal-sex",
+   "nom": "Smoothie Matinal Sex",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Orange",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 50,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Abricot",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mettre tous les ingrédients dans un mixeur.",
+    "Mixer jusqu’à une texture bien lisse."
+   ]
+  },
+  {
+   "id": "smoothie-resurrection",
+   "nom": "Smoothie Résurrection",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Banane",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pêche",
+     "qte": 4,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 50,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mettre tous les ingrédients dans un mixeur.",
+    "Mixer jusqu’à une texture bien lisse."
+   ]
+  },
+  {
+   "id": "porridge",
+   "nom": "Porridge",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 5,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Flocons de quinoa",
+     "qte": 80,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Vanille",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Banane",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 40,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de chia",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Poudre de maca",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 20,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Mûres",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Framboises",
+     "qte": 40,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Noix de coco râpée",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de graines de tournesol",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger flocons de quinoa, chia, vanille, maca, sel et cannelle.",
+    "Porter à ébullition 10 cl d’eau et 15 cl de lait de coco.",
+    "Ajouter le mélange à feu doux et remuer 4 min.",
+    "Ajouter la banane et le reste du lait, cuire encore 2 min.",
+    "Verser dans un bol et garnir de fruits, coco et purée de graines de tournesol."
+   ]
+  },
+  {
+   "id": "muesli",
+   "nom": "Muesli",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 5,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Flocons de sarrasin",
+     "qte": 80,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de chia",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Vanille",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Poire",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 40,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Figue séchée",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Date séchée",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 14,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de graines de tournesol",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Mûres",
+     "qte": 60,
+     "unite": "g",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger les flocons de sarrasin, la chia et la vanille.",
+    "Ajouter la poire coupée en morceaux et le lait de coco ; laisser reposer au frais si possible.",
+    "Garnir de figue, date, fruits rouges et purée de graines de tournesol."
+   ]
+  },
+  {
+   "id": "choco-noyade-doranges",
+   "nom": "Choco noyade d’oranges",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Orange",
+     "qte": 3.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Chocolat noir",
+     "qte": 60,
+     "unite": "g",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Peler les oranges et les couper en fines tranches.",
+    "Les arroser de jus d’orange et réserver 20 min au frais.",
+    "Faire fondre le chocolat.",
+    "Dresser les tranches avec un peu de jus et napper de chocolat fondu."
+   ]
+  },
+  {
+   "id": "tartare-fruite",
+   "nom": "Tartare fruité",
+   "categorie": "Petit-déjeuner",
+   "anti": true,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Poire",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pêche",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 1.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Menthe",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 6.7,
+     "unite": "g",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Écraser une pêche avec le miel, la menthe et un filet de citron.",
+    "Couper les poires et l’autre pêche en petits dés, mélanger avec la préparation.",
+    "Tasser dans des ramequins et réserver 30 min au frais.",
+    "Démouler et décorer de myrtilles et de menthe."
+   ]
+  },
+  {
+   "id": "mat-pudding",
+   "nom": "Mat Pudding",
+   "categorie": "Petit-déjeuner",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Lait de coco",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de courge",
+     "qte": 3,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de tournesol",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de chia",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de lin",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 15,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Framboises",
+     "qte": 60,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Cacao",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Menthe",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mettre le lait de coco et tous les ingrédients secs dans un mixeur.",
+    "Ajouter une partie des fruits rouges et le citron.",
+    "Mixer 4 min jusqu’à une texture crémeuse.",
+    "Servir dans un bol avec le reste des fruits."
+   ]
+  },
+  {
+   "id": "bruschetta-di-tomata",
+   "nom": "Bruschetta di tomata",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": 25,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Pain de seigle au levain",
+     "qte": 3.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Tomate",
+     "qte": 260,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Mozzarella di bufala",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.3,
+     "unite": "bouquet",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 180 °C ; huiler les tranches de pain et les griller 6 min.",
+    "Couper les tomates en quartiers sans pépins et la mozzarella en tranches.",
+    "Faire revenir les tomates à la poêle jusqu’à ce qu’elles soient fondantes ; saler, poivrer.",
+    "Garnir le pain de tomates, mozzarella et basilic.",
+    "Repasser 6 min au four."
+   ]
+  },
+  {
+   "id": "tartare-de-concombre",
+   "nom": "Tartare de concombre",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Concombre",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Tomate",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 4,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Fond d’artichaut",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper une moitié de concombre en fines rondelles et l’autre en dés ; saler et laisser dégorger.",
+    "Préparer la sauce : citron, huile, échalote, sel et poivre.",
+    "Dresser les rondelles, éventuellement avec un fond d’artichaut au centre.",
+    "Mélanger dés de concombre et de tomate, déposer dessus.",
+    "Arroser de sauce et parsemer d’aneth et de basilic."
+   ]
+  },
+  {
+   "id": "mat-houmous",
+   "nom": "Mat Houmous",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Pois chiches",
+     "qte": 400,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de sésame",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 2.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.5,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Paprika",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des pois chiches cuits (ou faire tremper puis cuire des pois chiches secs).",
+    "Écraser l’ail en purée.",
+    "Mixer les pois chiches avec l’huile, l’ail, la purée de sésame, le sel, le citron et les épices jusqu’à une texture lisse.",
+    "Servir avec du persil, un filet d’huile et un peu de paprika."
+   ]
+  },
+  {
+   "id": "tartare-de-tomates",
+   "nom": "Tartare de tomates",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Tomates cerises",
+     "qte": 300,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Mozzarella di bufala",
+     "qte": 150,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.5,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les tomates cerises en petits dés sans pépins.",
+    "Mélanger l’huile d’olive, la mozzarella en dés, une partie du basilic et un peu de sel.",
+    "Verser sur les tomates et mélanger.",
+    "Servir en ramequins avec du basilic et une pincée de curcuma."
+   ]
+  },
+  {
+   "id": "crevettes-a-l-orange",
+   "nom": "Crevettes à l orange",
+   "categorie": "Accompagnements",
+   "anti": true,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Crevettes",
+     "qte": 400,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Orange",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Cuire les crevettes 10 min à la poêle avec un peu d’huile.",
+    "Les décortiquer.",
+    "Mélanger jus d’orange et de citron, ail écrasé, herbes, épices et huile d’olive.",
+    "Napper les crevettes de cette sauce et réserver 30 min au frais."
+   ]
+  },
+  {
+   "id": "matgic-guacamole",
+   "nom": "Matgic Guacamole",
+   "categorie": "Accompagnements",
+   "anti": true,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Avocat",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de colza",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Prélever la chair de l’avocat.",
+    "La mixer avec sel, poivre, curcuma, un filet d’huile et de citron.",
+    "Ajouter un peu de piment ou de poivron si souhaité."
+   ]
+  },
+  {
+   "id": "mat-sardines",
+   "nom": "Mat Sardines",
+   "categorie": "Accompagnements",
+   "anti": true,
+   "prep": 20,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Sardine",
+     "qte": 400,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 3.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Olives",
+     "qte": 40,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Rincer et vider les sardines (ou les demander préparées au poissonnier).",
+    "Hacher les olives, le persil et le basilic.",
+    "Saisir les sardines à l’huile d’olive puis ajouter olives, herbes et sel.",
+    "Servir chaud ou froid."
+   ]
+  },
+  {
+   "id": "saint-jacques-poelees",
+   "nom": "Saint-Jacques poêlées",
+   "categorie": "Accompagnements",
+   "anti": true,
+   "prep": 60,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Noix de Saint-Jacques",
+     "qte": 10,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citronnelle",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Mandarine",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Faire mariner les Saint-Jacques avec persil, citronnelle, gingembre et un peu d’huile.",
+    "Éplucher les mandarines en quartiers.",
+    "Saisir les Saint-Jacques 2 min 30 de chaque côté à feu moyen.",
+    "Chauffer les quartiers de mandarine dans la même poêle.",
+    "Servir avec persil, citronnelle et quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "tartare-de-maquereau",
+   "nom": "Tartare de maquereau",
+   "categorie": "Accompagnements",
+   "anti": true,
+   "prep": 20,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Maquereau fumé",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.35,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Ciboulette",
+     "qte": 0.65,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Yaourt au lait de coco",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Retirer la peau des filets de maquereau et les émietter.",
+    "Mélanger avec persil, citron, yaourt coco, ciboulette et poivre.",
+    "Réserver au frais ; servir sur du pain ou des pancakes."
+   ]
+  },
+  {
+   "id": "verrine-mozzamat",
+   "nom": "Verrine Mozzamat",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Mozzarella di bufala",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Tapenade d’olives",
+     "qte": 25,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Tomate",
+     "qte": 2.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Tomates séchées",
+     "qte": 25,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Pistou",
+     "qte": 25,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les tomates en petits dés sans pépins.",
+    "Mixer les tomates séchées en purée et les mélanger aux dés de tomate.",
+    "Couper la mozzarella en fins disques.",
+    "Monter les verrines : tomate, mozzarella, tapenade, mozzarella, pistou ; ajouter quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "mozza-figues",
+   "nom": "Mozza figues",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Figue",
+     "qte": 350,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Mozzarella di bufala",
+     "qte": 150,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de colza",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.4,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper la mozzarella en fines rondelles et l’étaler dans un plat.",
+    "Mélanger citron, huiles, sel, ail haché et poivre ; verser dessus.",
+    "Laisser mariner 2 h au frais.",
+    "Ajouter les figues en rondelles, le persil et le basilic avant de servir."
+   ]
+  },
+  {
+   "id": "caviar-daubergines",
+   "nom": "Caviar d’aubergines",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 25,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Aubergine",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 190 °C et griller les aubergines entières en les retournant.",
+    "Récupérer la chair à la cuillère.",
+    "Écraser l’ail avec un filet d’huile et le jus de citron.",
+    "Mixer la chair avec cette sauce, le persil et le cumin.",
+    "Assaisonner et servir avec quelques herbes."
+   ]
+  },
+  {
+   "id": "soupe-aux-choux",
+   "nom": "Soupe aux choux",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Bouillon de légumes",
+     "qte": 0.5,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon rouge",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Chou-fleur",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 10,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Laver les légumes ; couper le chou-fleur en fleurettes et les carottes en rondelles.",
+    "Porter le bouillon à ébullition avec les légumes, le citron, l’ail, les épinards et l’oignon.",
+    "Cuire 25 min à couvert.",
+    "Mixer avec curcuma, gingembre, sel et poivre ; ajouter le basilic."
+   ]
+  },
+  {
+   "id": "salade-betteraves",
+   "nom": "Salade betteraves",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Betterave",
+     "qte": 4,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Radis",
+     "qte": 10,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Avocat",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 67,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Mangue",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Cuire les betteraves si besoin (25 min) puis les couper en dés.",
+    "Hacher oignon, échalote et ail ; couper radis, mangue et avocat en fines tranches.",
+    "Mélanger épinards, betterave, oignon, échalote, huile, citron, curcuma, sel, poivre et persil.",
+    "Dresser avec l’avocat, la mangue et le radis par-dessus."
+   ]
+  },
+  {
+   "id": "soupe-popeye",
+   "nom": "Soupe Popeye",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 10,
+   "cuisson": 20,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 240,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 32,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Faire revenir oignon, échalote et ail hachés à l’huile d’olive.",
+    "Ajouter carotte, patates douces et épinards.",
+    "Couvrir d’eau, ajouter basilic, curcuma et sel ; cuire 15 min.",
+    "Mixer avec la crème de coco et poivrer."
+   ]
+  },
+  {
+   "id": "gazpamatcho",
+   "nom": "Gazpamatcho",
+   "categorie": "Soupes et salades",
+   "anti": false,
+   "prep": 20,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Oignon",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivron rouge",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Concombre",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Tomates pelées",
+     "qte": 286,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.05,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 4.3,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Tabasco",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Éplucher les légumes (sauf le concombre), épépiner poivron et tomates.",
+    "Couper le tout en morceaux dans un saladier.",
+    "Assaisonner : sel, poivre, huile, citron et un peu de basilic.",
+    "Mixer jusqu’à une texture lisse, ajouter tabasco et miel.",
+    "Servir bien frais avec du basilic."
+   ]
+  },
+  {
+   "id": "soupe-matador",
+   "nom": "Soupe Matador",
+   "categorie": "Soupes et salades",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 25,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Lentilles",
+     "qte": 250,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 0.5,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 7.5,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Boisson de riz",
+     "qte": 0.5,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.5,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Menthe",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Rincer les lentilles et les cuire 23 min.",
+    "Faire revenir oignons et carotte 6 min à la poêle.",
+    "Cuire les patates douces en rondelles 20 min.",
+    "Réunir avec citron, boisson de riz, herbes et cumin.",
+    "Assaisonner et finir avec un filet d’huile d’olive."
+   ]
+  },
+  {
+   "id": "matgic-chili",
+   "nom": "Matgic Chili",
+   "categorie": "Soupes et salades",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 25,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Bouillon de légumes",
+     "qte": 27,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Poivron rouge",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Haricots rouges",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Lentilles",
+     "qte": 45,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Champignons de Paris",
+     "qte": 20,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Pomme de terre",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Concentré de tomate",
+     "qte": 47,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des haricots rouges cuits (ou tremper 12 h puis cuire 1 h 30).",
+    "Cuire les lentilles 23 min.",
+    "Chauffer le bouillon ; ajouter oignon, pommes de terre, ail, champignons, concentré de tomate, basilic, curcuma et poivron ; cuire 20 min.",
+    "Ajouter haricots, lentilles et crème de coco ; cuire 5 min.",
+    "Assaisonner et décorer de basilic."
+   ]
+  },
+  {
+   "id": "brocoli-soupe",
+   "nom": "Brocoli soupe",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 35,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Brocoli",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 75,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 0.5,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Pomme de terre",
+     "qte": 75,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper le brocoli en bouquets, carottes et pommes de terre en morceaux.",
+    "Faire revenir les échalotes 6 min à l’huile d’olive.",
+    "Ajouter les légumes 2 min, puis l’eau, le sel et le basilic.",
+    "Cuire 35 min à couvert.",
+    "Mixer et poivrer."
+   ]
+  },
+  {
+   "id": "soupe-potiron",
+   "nom": "Soupe Potiron",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 35,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Potiron",
+     "qte": 750,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 0.38,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de colza",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Éplucher le potiron et le couper en dés.",
+    "Faire revenir oignon, échalote, gingembre et curcuma 4 min, puis le potiron 5 min.",
+    "Ajouter l’eau, le sel, le basilic et la cannelle ; cuire 20 min à couvert.",
+    "Ajouter huile de colza, poivre et citron, puis mixer jusqu’à une texture onctueuse."
+   ]
+  },
+  {
+   "id": "soupe-betteraves",
+   "nom": "Soupe betteraves",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 35,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Betterave",
+     "qte": 2.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 3.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 0.5,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Orange",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Éplucher et couper betteraves et échalotes.",
+    "Les cuire 35 min dans l’eau à feu moyen.",
+    "Mixer, puis ajouter jus d’orange, miel, citron, sel et poivre ; mixer à nouveau.",
+    "Réfrigérer 45 min.",
+    "Servir avec un trait de crème de coco et du persil."
+   ]
+  },
+  {
+   "id": "soupe-champi",
+   "nom": "Soupe champi",
+   "categorie": "Soupes et salades",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 15,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Lait d’épeautre",
+     "qte": 25,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Champignons de Paris",
+     "qte": 35,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Shiitakés",
+     "qte": 18,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Laurier",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Hacher ail, échalote et oignon et les faire revenir 5 min à l’huile.",
+    "Ajouter les champignons lavés.",
+    "Ajouter gingembre, lait d’épeautre et laurier ; mijoter 3 min.",
+    "Ajouter le persil ; mixer ou non selon le goût et poivrer."
+   ]
+  },
+  {
+   "id": "salade-patates",
+   "nom": "Salade patates",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 15,
+   "cuisson": 25,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Patate douce",
+     "qte": 250,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sauce Salsa Matgica",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Préparer la sauce Salsa Matgica.",
+    "Cuire les patates douces en rondelles 20 min à l’eau salée.",
+    "Les faire dorer 7 min à la poêle ; saler, poivrer.",
+    "Mélanger avec la sauce."
+   ]
+  },
+  {
+   "id": "soupe-carotte-coco",
+   "nom": "Soupe carotte coco",
+   "categorie": "Soupes et salades",
+   "anti": true,
+   "prep": 25,
+   "cuisson": 35,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Carotte",
+     "qte": 500,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 0.6,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 7.5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les carottes en rondelles et les cuire 35 min à feu doux dans l’eau salée.",
+    "Hors du feu, ajouter cumin, cannelle, persil, coriandre, citron, lait de coco et oignon.",
+    "Mixer jusqu’à une texture lisse."
+   ]
+  },
+  {
+   "id": "bouillon-matador",
+   "nom": "Bouillon Matador",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 15,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Haricots blancs",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Bouillon de légumes",
+     "qte": 33,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Lait d’épeautre",
+     "qte": 17,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Concentré de tomate",
+     "qte": 67,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 17,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des haricots blancs cuits (ou tremper 12 h puis cuire 1 h 30).",
+    "Chauffer le bouillon avec le lait d’épeautre, les haricots et la patate douce en dés ; cuire 15 min.",
+    "Ajouter curcuma, coriandre, concentré de tomate et épinards.",
+    "Faire revenir ail, échalote et gingembre 2 min, puis cumin et herbes ; verser dans le bouillon.",
+    "Ajouter zeste de citron, sel et poivre ; servir avec basilic et persil."
+   ]
+  },
+  {
+   "id": "tajine-patates",
+   "nom": "Tajine patates",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 70,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Patate douce",
+     "qte": 300,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Courgette",
+     "qte": 280,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 20,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.4,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Raisins secs",
+     "qte": 16,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Safran",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Paprika",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper patates douces et courgettes en morceaux ; émincer oignons et échalotes.",
+    "Faire fondre oignons et échalotes 4 min à l’huile avec cannelle, safran, paprika et persil.",
+    "Ajouter patates, courgettes et raisins secs ; couvrir d’eau à mi-hauteur avec gingembre et coriandre.",
+    "Mijoter 50 min à feu doux en ajoutant de l’eau si besoin.",
+    "Assaisonner ; servir avec du riz complet."
+   ]
+  },
+  {
+   "id": "matgic-riz",
+   "nom": "Matgic Riz",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Chou-fleur",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 17,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Lait d’épeautre",
+     "qte": 17,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Tomate",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivron vert",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 10,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Pois chiches",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Riz",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des pois chiches cuits (ou tremper puis cuire 1 h 30).",
+    "Faire revenir ail, échalote et oignon 4 min.",
+    "Ajouter l’eau, curcuma, coriandre, sel et le chou-fleur en morceaux.",
+    "Ajouter tomate et poivron ; cuire 15 min.",
+    "Ajouter lait d’épeautre, pois chiches et épinards ; cuire 10 min.",
+    "Assaisonner, ajouter le persil ; servir avec du riz."
+   ]
+  },
+  {
+   "id": "tajine-charismatique",
+   "nom": "Tajine charismatique",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 80,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Pomme de terre",
+     "qte": 400,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Tomate",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Concentré de tomate",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les pommes de terre en rondelles.",
+    "Monder et épépiner les tomates, les couper en morceaux.",
+    "Faire revenir échalote, oignons et ail 4 min à l’huile.",
+    "Ajouter gingembre, cumin, sel, concentré et tomates ; cuire 15 min.",
+    "Ajouter les pommes de terre (et un peu d’eau) ; cuire 45 min.",
+    "Finir avec coriandre, persil et quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "mat-bouillon",
+   "nom": "Mat Bouillon",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Lentilles",
+     "qte": 80,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Concentré de tomate",
+     "qte": 40,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 14,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 20,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Rincer les lentilles ; couper les patates douces en rondelles.",
+    "Faire revenir ail, échalote et oignon avec gingembre, curcuma, coriandre et basilic.",
+    "Ajouter concentré, lentilles, patates et de l’eau ; cuire 20 min.",
+    "Ajouter les épinards et cuire 7 min.",
+    "Assaisonner et servir avec un filet d’huile."
+   ]
+  },
+  {
+   "id": "mat-burrito",
+   "nom": "Mat Burrito",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 15,
+   "cuisson": 15,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Haricots blancs",
+     "qte": 160,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon rouge",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Champignons de Paris",
+     "qte": 28,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Shiitakés",
+     "qte": 28,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 320,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Piment de Cayenne",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Tortillas de maïs/riz",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des haricots cuits.",
+    "Faire revenir ail, oignon et échalote 5 min.",
+    "Ajouter les champignons 4 min.",
+    "Ajouter épinards, haricots, gingembre, citron, piment, persil, sel et poivre.",
+    "Garnir les tortillas et les rouler."
+   ]
+  },
+  {
+   "id": "galette-matgic-champi",
+   "nom": "Galette Matgic Champi",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 25,
+   "cuisson": 40,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Œuf",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Farine de sarrasin",
+     "qte": 31,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 7.5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de tournesol",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Poudre à lever",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Champignons de Paris",
+     "qte": 25,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Shiitakés",
+     "qte": 25,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Fond d’artichaut",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Pâte : mélanger farine, sel et poivre, ajouter les œufs puis le liquide et l’huile ; laisser reposer.",
+    "Hacher champignons et échalote.",
+    "Les faire revenir à feu vif avec la crème de coco, sel, poivre et persil.",
+    "Cuire les fonds d’artichaut 30 min, les égoutter et les couper.",
+    "Cuire les galettes et les garnir de champignons et d’artichaut."
+   ]
+  },
+  {
+   "id": "aubergines-farcies",
+   "nom": "Aubergines farcies",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 25,
+   "cuisson": 50,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Aubergine",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.35,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Tomate",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon rouge",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivron vert",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.35,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Hacher échalotes, oignons et ail.",
+    "Couper les aubergines en deux et les cuire 12 min à la poêle.",
+    "Cuire la patate douce en rondelles 25 min puis la couper en dés.",
+    "Faire sauter persil, tomate, oignon, échalote, ail, curcuma, poivron, huile et citron.",
+    "Farcir les aubergines, ajouter la patate douce autour et cuire 25 min à feu doux."
+   ]
+  },
+  {
+   "id": "bouillon-terroir",
+   "nom": "Bouillon terroir",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Haricots blancs",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lentilles",
+     "qte": 67,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Concentré de tomate",
+     "qte": 1.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Potiron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de sésame",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des haricots blancs cuits ; cuire les lentilles.",
+    "Couper patates douces, potiron, oignons, échalote et ail ; ciseler aneth et persil.",
+    "Faire revenir ail, échalote et oignons 4 min, ajouter tous les légumes et les haricots.",
+    "Couvrir d’eau, ajouter les lentilles et cuire 30 min.",
+    "Assaisonner, ajouter la purée de sésame et quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "bouillon-brocoli",
+   "nom": "Bouillon brocoli",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 20,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Haricots blancs",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Brocoli",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pomme de terre",
+     "qte": 3.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de courge",
+     "qte": 5,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Bouillon de légumes",
+     "qte": 62,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des haricots blancs cuits.",
+    "Couper pommes de terre, oignons, carottes, échalote et ail ; ciseler les herbes.",
+    "Faire revenir ail, échalote et oignons, puis ajouter le reste des légumes et les haricots.",
+    "Couvrir de bouillon et cuire 30 min.",
+    "Assaisonner, ajouter curcuma, huile et crème de coco."
+   ]
+  },
+  {
+   "id": "mat-poke-bowl",
+   "nom": "Mat Poke Bowl",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 30,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Edamame",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 17,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Riz complet",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Avocat",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Piment de Cayenne",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de sésame",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Sauce soja",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de sésame",
+     "qte": 1.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.65,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Vinaigre de riz",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Cuire le riz et le répartir dans les bols.",
+    "Couper l’avocat en cubes, râper la carotte, hacher oignon, échalote et ail.",
+    "Mélanger huile de sésame, vinaigre de riz, gingembre, coriandre, piment, sésame et sauce soja.",
+    "Y enrober les légumes et l’avocat, puis disposer sur le riz.",
+    "Ajouter edamame, herbes et quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "mat-pad-thai",
+   "nom": "Mat Pad Thaï",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 30,
+   "cuisson": 16,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Tofu",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pâtes de riz",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Brocoli",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de graines de tournesol",
+     "qte": 1.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.35,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sauce soja",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Faire dorer le tofu en dés 10 min à la poêle.",
+    "Ajouter brocoli, échalote et ail ; cuire 6 min.",
+    "Cuire les pâtes de riz selon le paquet.",
+    "Ajouter la carotte râpée 1 min, puis persil, citron, curcuma et gingembre.",
+    "Sauce : mélanger purée de graines de tournesol, sauce soja et un peu d’eau.",
+    "Mélanger pâtes et sauce, ajouter la garniture et quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "matgic-patates",
+   "nom": "Matgic patates",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 30,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Patate douce",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.35,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Ciboulette",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Haricots blancs",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Utiliser des haricots cuits ; cuire la patate douce en rondelles à l’eau.",
+    "Faire revenir oignons, échalote et ail 5 min à l’huile.",
+    "Ajouter patate douce, haricots, gingembre, ciboulette, persil, aneth, citron et sel.",
+    "Faire sauter 8 min, finir avec un filet d’huile et du poivre."
+   ]
+  },
+  {
+   "id": "bisque-de-langoustines",
+   "nom": "Bisque de langoustines",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 40,
+   "cuisson": 80,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Langoustine",
+     "qte": 11.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Champignons de Paris",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Shiitakés",
+     "qte": 33,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 4,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.35,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Langoustine",
+     "qte": 133,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Concentré de tomate",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vin blanc",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Hacher échalote, ail, oignon et carotte ; décortiquer les langoustines en gardant la chair à part.",
+    "Faire revenir les légumes 5 min, puis saisir les carcasses 4 min à feu vif.",
+    "Ajouter citron, concentré de tomate, eau, vin blanc et aneth ; cuire 50 min.",
+    "Mixer, filtrer, faire réduire 7 min puis ajouter la crème de coco et le sel ; mixer à nouveau.",
+    "Poêler les champignons 7 min et saisir la chair des langoustines 30 s par face.",
+    "Les ajouter à la bisque, assaisonner et parsemer d’herbes."
+   ]
+  },
+  {
+   "id": "tajine-de-sardines",
+   "nom": "Tajine de sardines",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 25,
+   "cuisson": 55,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Tomate",
+     "qte": 3.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 500,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Paprika",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Sardine",
+     "qte": 5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Monder, épépiner et concasser les tomates ; couper les patates douces en rondelles.",
+    "Faire fondre échalote et oignon à l’huile, ajouter tomates et épices ; cuire 8 min.",
+    "Ajouter les patates et de l’eau à mi-hauteur ; cuire 20 min à feu doux.",
+    "Farcir les sardines de persil et coriandre, arroser de citron et d’huile.",
+    "Les poser dans le tajine et cuire 25 min ; assaisonner avant de servir."
+   ]
+  },
+  {
+   "id": "maquereau-ses-droles-de-legumes",
+   "nom": "Maquereau & ses drôles de légumes",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 35,
+   "cuisson": 50,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Maquereau",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 4.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Poireau",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Courgette",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 6.7,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vin blanc",
+     "qte": 8,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Fumet de poisson",
+     "qte": 8.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 6.7,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Laurier",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Préparer un fumet : faire revenir oignon, échalotes et carotte, ajouter les parures de poisson, le vin blanc, l’eau, laurier et persil ; cuire 30 min puis filtrer.",
+    "Faire suer oignon et échalote hachés 4 min.",
+    "Ajouter vin blanc, fumet, sel, crème de coco et épinards ; cuire 8 min puis poivrer.",
+    "Ajouter l’huile d’olive et mixer la sauce.",
+    "Cuire les morceaux de maquereau huilés et salés 9 min au four à 160 °C.",
+    "Blanchir poireau et courgette 4 min.",
+    "Réunir légumes, maquereau et sauce dans un wok, cuire 10 min ; finir avec aneth, poivre et citron."
+   ]
+  },
+  {
+   "id": "ragout-de-maquereau",
+   "nom": "Ragoût de maquereau",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 90,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 500,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Paprika",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Maquereau",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les patates douces en rondelles ; émincer échalote et oignon.",
+    "Faire fondre échalote et oignon à l’huile avec les épices et le sel, 8 min.",
+    "Ajouter les patates et de l’eau à mi-hauteur ; cuire 50 min.",
+    "Garnir les maquereaux de basilic et coriandre, citron et huile ; les cuire 25 min dans la casserole.",
+    "Assaisonner et servir avec du basilic."
+   ]
+  },
+  {
+   "id": "boulettes-de-merlan",
+   "nom": "Boulettes de merlan",
+   "categorie": "Plats principaux",
+   "anti": false,
+   "prep": 25,
+   "cuisson": 22,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Filet de merlan",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 6.2,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poireau",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pain de petit épeautre",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 500,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mixer le merlan avec la mie de pain, l’ail, le basilic et le curcuma.",
+    "Former des boulettes et les laisser reposer.",
+    "Faire revenir échalote et oignon 5 min.",
+    "Ajouter les légumes en rondelles, les épices et les herbes, couvrir d’eau à mi-hauteur ; cuire 15 min puis ajouter le lait de coco.",
+    "Déposer les boulettes, arroser de citron et cuire 7 min à feu doux."
+   ]
+  },
+  {
+   "id": "magret-de-canard-sa-puree",
+   "nom": "Magret de canard & sa purée",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 15,
+   "cuisson": 25,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Sauce Bigarade",
+     "qte": 2.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Magret de canard",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pomme de terre",
+     "qte": 467,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 3.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de tournesol",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Préparer la sauce Bigarade et la garder au chaud.",
+    "Cuire les pommes de terre 20 min (eau + lait végétal) puis les écraser avec crème de coco, huile, sel, poivre et un peu d’eau de cuisson.",
+    "Quadriller la peau du magret.",
+    "Saisir le magret 3 min de chaque côté puis le passer 10 min au four à 180 °C.",
+    "Trancher et servir avec la purée et la sauce."
+   ]
+  },
+  {
+   "id": "tajine-de-poulet",
+   "nom": "Tajine de poulet",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 25,
+   "cuisson": 75,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Oignon",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cuisse de poulet fermier",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Potiron",
+     "qte": 500,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Safran",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Désosser les cuisses de poulet et couper la chair ; émincer oignon, carotte, échalote ; couper le potiron.",
+    "Saisir le poulet 5 min à la poêle.",
+    "Faire fondre échalote et oignon avec les épices, le safran, le persil et la cannelle.",
+    "Ajouter le poulet et de l’eau à mi-hauteur ; cuire 45 min à couvert.",
+    "Dorer le potiron à la poêle, assaisonner et napper de miel.",
+    "L’ajouter au tajine et cuire 25 min ; finir avec herbes et citron."
+   ]
+  },
+  {
+   "id": "tajine-de-canard",
+   "nom": "Tajine de canard",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 25,
+   "cuisson": 60,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Patate douce",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Courgette",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cuisse de canard confite",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de sésame",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Paprika",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Dégraisser les cuisses de canard ; émincer oignon, carotte, échalote, ail ; couper patates douces et courgettes.",
+    "Faire revenir les aromates, ajouter les épices, le safran et les herbes, puis les légumes et de l’eau à mi-hauteur.",
+    "Cuire 45 min à couvert.",
+    "Ajouter les cuisses de canard et cuire 15 min.",
+    "Servir avec des graines de sésame grillées, des herbes et du citron."
+   ]
+  },
+  {
+   "id": "epaule-dagneau",
+   "nom": "Épaule d’agneau",
+   "categorie": "Plats principaux",
+   "anti": true,
+   "prep": 20,
+   "cuisson": 150,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Patate douce",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 2.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poireau",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Laurier",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 6.2,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 150 °C (chaleur tournante).",
+    "Mélanger huile, miel, citron, ail et échalotes hachés, sel et laurier.",
+    "Badigeonner l’épaule, ajouter l’aneth et un peu d’eau dans le plat ; cuire 2 h en arrosant à mi-cuisson.",
+    "30 min avant la fin, cuire à la vapeur patates douces, oignon et poireaux avec persil, sel et huile.",
+    "Poivrer et servir."
+   ]
+  },
+  {
+   "id": "mat-cacao-pancakes",
+   "nom": "Mat Cacao Pancakes",
+   "categorie": "Snacks et goûters",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Farine de sarrasin",
+     "qte": 33,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Farine de manioc",
+     "qte": 17,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 8.3,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Cacao",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Banane",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poudre à lever",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger les farines, le sel, le miel, la banane écrasée, la cannelle, le cacao et la poudre à lever.",
+    "Ajouter le lait de coco jusqu’à une pâte lisse ; laisser reposer 2 h.",
+    "Cuire de petites louches de pâte 2 à 4 min à la poêle.",
+    "Servir avec des myrtilles, du miel ou du purée de graines de tournesol."
+   ]
+  },
+  {
+   "id": "mathe-glace-maison",
+   "nom": "Mathé Glacé Maison",
+   "categorie": "Snacks et goûters",
+   "anti": true,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Menthe",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Menthe séchée",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Camomille séchée",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Pêche",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Glaçons",
+     "qte": 3,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Verveine",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Thé vert",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 0.5,
+     "unite": "L",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Porter l’eau à ébullition.",
+    "Faire infuser thé, menthe, camomille et verveine 5 min.",
+    "Ajouter le miel, le citron et quelques quartiers de pêche.",
+    "Laisser refroidir 2 h ; servir avec glaçons et menthe."
+   ]
+  },
+  {
+   "id": "myrtilles-mat-smoothie",
+   "nom": "Myrtilles Mat Smoothie",
+   "categorie": "Snacks et goûters",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Myrtilles",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Banane",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de graines de tournesol",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de lin",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Framboises",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 25,
+     "unite": "cl",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mixer tous les ingrédients en ajoutant le liquide petit à petit jusqu’à la texture voulue."
+   ]
+  },
+  {
+   "id": "fondue-chocolat",
+   "nom": "Fondue chocolat",
+   "categorie": "Snacks et goûters",
+   "anti": false,
+   "prep": 25,
+   "cuisson": 35,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Noix de coco râpée",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Chocolat noir",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Vanille",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Fruits de saison",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les fruits en morceaux et les arroser de citron.",
+    "Faire fondre le chocolat avec le lait de coco.",
+    "Ajouter la crème de coco, la vanille et la cannelle ; mélanger.",
+    "Tremper les fruits dans la fondue."
+   ]
+  },
+  {
+   "id": "mat-limonade",
+   "nom": "Mat Limonade",
+   "categorie": "Snacks et goûters",
+   "anti": true,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Eau",
+     "qte": 0.5,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Porter à ébullition une tasse d’eau avec le gingembre et le miel, puis cuire 5 min à feu doux.",
+    "Laisser tiédir le sirop 15 min et le filtrer.",
+    "Verser dans une bouteille avec le jus des citrons et 1 L d’eau.",
+    "Servir avec des glaçons."
+   ]
+  },
+  {
+   "id": "tartare-framboises",
+   "nom": "Tartare framboises",
+   "categorie": "Desserts",
+   "anti": true,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Framboises",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Fraise",
+     "qte": 67,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Poire",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 1.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper framboises et fraises en petits morceaux.",
+    "Couper la poire en dés et l’arroser de citron.",
+    "Mélanger miel, basilic ciselé, huile d’olive et cannelle.",
+    "Napper délicatement les fruits et servir en verrines."
+   ]
+  },
+  {
+   "id": "tartare-mangue",
+   "nom": "Tartare mangue",
+   "categorie": "Desserts",
+   "anti": true,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Ananas",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Mangue",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vanille",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Noix de coco râpée",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper l’ananas et les mangues en petits cubes.",
+    "Mélanger avec vanille, lait de coco, coco râpée et cannelle.",
+    "Servir en ramequins avec une feuille de basilic."
+   ]
+  },
+  {
+   "id": "marmelade-rouge",
+   "nom": "Marmelade rouge",
+   "categorie": "Desserts",
+   "anti": false,
+   "prep": 10,
+   "cuisson": 15,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Poire",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pomme",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Mûres",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Fraise",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Sirop d’érable",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 1.5,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper pommes et poires en dés et les citronner.",
+    "Les cuire 10 min à feu doux.",
+    "Ajouter myrtilles et mûres, porter 30 s à ébullition, ajouter le reste de citron.",
+    "Servir avec un peu de sirop d’érable et de miel."
+   ]
+  },
+  {
+   "id": "matgic-pudding",
+   "nom": "Matgic pudding",
+   "categorie": "Desserts",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Lait de coco",
+     "qte": 75,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 400,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Framboises",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de chia",
+     "qte": 3,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Vanille",
+     "qte": 1,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger lait de coco, miel, vanille, cannelle, citron et graines de chia ; laisser reposer 1 h.",
+    "Mixer les fruits rouges.",
+    "Servir le pudding en verrine recouvert du coulis et d’une feuille de menthe."
+   ]
+  },
+  {
+   "id": "mousse-chocomat",
+   "nom": "Mousse chocomat",
+   "categorie": "Desserts",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Jus de pois chiches",
+     "qte": 150,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Chocolat noir",
+     "qte": 150,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 3,
+     "unite": "càc",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Récupérer le jus de cuisson des pois chiches (aquafaba).",
+    "Le monter en neige ferme au batteur.",
+    "Faire fondre le chocolat et le laisser tiédir 10 min.",
+    "Incorporer délicatement le chocolat à la mousse.",
+    "Réfrigérer 6 h."
+   ]
+  },
+  {
+   "id": "glace-banane",
+   "nom": "Glace banane",
+   "categorie": "Desserts",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Banane",
+     "qte": 3,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de graines de tournesol",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Mûres",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Vanille",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les bananes en morceaux et les congeler environ 3 h avec un peu de citron.",
+    "Mixer les bananes avec le purée de graines de tournesol, les fruits rouges, la vanille et le citron.",
+    "Remettre au congélateur 1 h ou plus."
+   ]
+  },
+  {
+   "id": "mat-crumble",
+   "nom": "Mat Crumble",
+   "categorie": "Desserts",
+   "anti": false,
+   "prep": 10,
+   "cuisson": 30,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Pomme",
+     "qte": 2.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Framboises",
+     "qte": 24,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Mûres",
+     "qte": 24,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 3.25,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de courge",
+     "qte": 12,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de tournesol",
+     "qte": 12,
+     "unite": "g",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les pommes en dés.",
+    "Les cuire 10 min à feu doux avec un peu d’huile, du miel et du citron.",
+    "Chauffer les fruits rouges 3 min avec du citron.",
+    "Mixer graines de courge, graines de tournesol, miel et cannelle.",
+    "Préchauffer le four à 180 °C, recouvrir les fruits du mélange de graines et cuire 25 min."
+   ]
+  },
+  {
+   "id": "mat-crepe",
+   "nom": "Mat Crêpe",
+   "categorie": "Desserts",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Sel non raffiné",
+     "qte": 2.7,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Farine de sarrasin",
+     "qte": 100,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 23,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Œuf",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de tournesol",
+     "qte": 0.25,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Pomme de terre",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Chocolat noir",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Poire",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mélanger la farine et le sel, ajouter l’eau peu à peu puis les œufs ; laisser reposer plusieurs heures.",
+    "Faire fondre le chocolat avec un peu d’eau.",
+    "Couper les poires en tranches.",
+    "Huiler légèrement la poêle et cuire les galettes environ 1 min à feu vif.",
+    "Garnir de poire et napper de chocolat."
+   ]
+  },
+  {
+   "id": "sauce-tomate",
+   "nom": "Sauce tomate",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 25,
+   "cuisson": 70,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Tomate",
+     "qte": 1000,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vin blanc",
+     "qte": 5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Laurier",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Thym",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Préchauffer le four à 170 °C.",
+    "Monder les tomates (30 s dans l’eau bouillante), les peler, les épépiner et les couper.",
+    "Faire revenir l’oignon et l’ail hachés 6 min à l’huile d’olive.",
+    "Ajouter tomates, laurier, persil, thym, poivre, gros sel et vin blanc ; porter à ébullition.",
+    "Couvrir de papier cuisson et cuire 1 h 10 au four.",
+    "Retirer le thym et mixer jusqu’à une sauce onctueuse."
+   ]
+  },
+  {
+   "id": "sauce-aioli",
+   "nom": "Sauce aïoli",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 20,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Ail",
+     "qte": 3,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Jaune d’œuf",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de tournesol",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Moutarde",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Écraser l’ail en purée.",
+    "Fouetter avec les jaunes d’œuf et la moutarde.",
+    "Incorporer les huiles en filet en fouettant.",
+    "Assaisonner de sel, poivre et quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "sauce-tartare",
+   "nom": "Sauce tartare",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Oignon blanc",
+     "qte": 50,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Jaune d’œuf",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Moutarde",
+     "qte": 0.5,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Ciboulette",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de tournesol",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Hacher l’oignon et ciseler la ciboulette.",
+    "Fouetter jaunes d’œuf, moutarde et huile.",
+    "Ajouter persil, ciboulette, oignon, citron, sel et poivre ; mélanger."
+   ]
+  },
+  {
+   "id": "sauce-gravlax",
+   "nom": "Sauce Gravlax",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Jaune d’œuf",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de tournesol",
+     "qte": 6,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Moutarde",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Fouetter le jaune d’œuf avec la moutarde, le sel et le poivre.",
+    "Verser l’huile en filet en fouettant, puis ajouter le miel.",
+    "Ajouter l’aneth et le persil hachés et quelques gouttes de citron."
+   ]
+  },
+  {
+   "id": "sauce-cepes",
+   "nom": "Sauce cèpes",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Cèpes",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Bouillon de légumes",
+     "qte": 33,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Fond de veau",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Crème de coco",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 13,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper les cèpes et les cuire 9 min à l’huile d’olive.",
+    "Faire revenir l’échalote 3 min, ajouter le bouillon et un tiers des cèpes ; cuire 10 min.",
+    "Ajouter crème de coco, sel, poivre et fond de veau ; cuire 12 min.",
+    "Mixer, puis ajouter le reste des cèpes ; réchauffer avant de servir."
+   ]
+  },
+  {
+   "id": "mayonnaise",
+   "nom": "Mayonnaise",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Jaune d’œuf",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Moutarde",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile de tournesol",
+     "qte": 15,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Fouetter les jaunes d’œuf avec la moutarde.",
+    "Incorporer l’huile progressivement en fouettant.",
+    "Ajouter le reste des ingrédients (variante verte : persil et échalote hachés)."
+   ]
+  },
+  {
+   "id": "sauce-curry",
+   "nom": "Sauce curry",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Graines de courge",
+     "qte": 15,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre en poudre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon rouge",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pâte de curry rouge",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Lait de coco",
+     "qte": 15,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2.5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Émincer l’oignon rouge ; griller les graines de courge 5 min à sec.",
+    "Faire revenir ail et oignon 4 min à l’huile.",
+    "Ajouter gingembre et pâte de curry ; chauffer 3 min.",
+    "Ajouter le lait de coco et le sel ; cuire 8 min.",
+    "Mixer, puis ajouter herbes, poivre et graines de courge."
+   ]
+  },
+  {
+   "id": "sauce-thai",
+   "nom": "Sauce thaï",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": 25,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Citron",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Piment rouge séché",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pâte de crevettes",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sauce Nam Pla",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Gingembre frais",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Pâte de piment rouge",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Sauce soja sucrée",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Griller le piment à sec 4 min, puis faire revenir l’ail et l’échalote.",
+    "Hacher finement le piment.",
+    "Mélanger tous les ingrédients (citron, pâte de crevettes, nam pla, gingembre, coriandre, curcuma, pâte de piment, sauce soja sucrée, sel, poivre).",
+    "Mixer jusqu’à une sauce lisse (ajouter un peu d’eau si besoin).",
+    "Mijoter 20 min à feu doux."
+   ]
+  },
+  {
+   "id": "pistou-aux-graines-de-tournesol",
+   "nom": "Pistou aux graines de tournesol",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Graines de tournesol",
+     "qte": 5,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.4,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 7.5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Griller les graines de tournesol 4 min à sec.",
+    "Écraser l’ail en purée.",
+    "Ciseler le basilic et mélanger avec les graines, l’ail et toute l’huile.",
+    "Saler et poivrer."
+   ]
+  },
+  {
+   "id": "pistou-tomate-aux-graines",
+   "nom": "Pistou tomate aux graines",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Graines de tournesol",
+     "qte": 5,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.4,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 7.5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Tomates confites",
+     "qte": 35,
+     "unite": "g",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Griller les graines de tournesol 4 min à sec.",
+    "Écraser l’ail en purée.",
+    "Ciseler le basilic et mélanger avec les graines, l’ail et toute l’huile.",
+    "Saler et poivrer.",
+    "Mixer le pistou avec 70 g de tomates confites coupées en morceaux."
+   ]
+  },
+  {
+   "id": "harissa",
+   "nom": "Harissa",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Piment de Cayenne séché",
+     "qte": 80,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Concentré de tomate",
+     "qte": 20,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 4,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 0.75,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Coriandre",
+     "qte": 0.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Équeuter les piments séchés et les faire tremper 10 h au frais.",
+    "Les égoutter ; hacher l’ail.",
+    "Mixer piments, concentré de tomate, échalote, ail, coriandre, huile, sel et cumin jusqu’à une pâte lisse.",
+    "Se conserve 10 jours au réfrigérateur."
+   ]
+  },
+  {
+   "id": "sauce-bigarade",
+   "nom": "Sauce bigarade",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Vinaigre de vin rouge",
+     "qte": 6.7,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Jus d’orange",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 1.3,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Fond de veau corsé",
+     "qte": 13,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Chauffer le vinaigre 7 min.",
+    "Ajouter le jus d’orange et laisser réduire d’un tiers.",
+    "Ajouter le fond de veau et cuire 7 min.",
+    "Ajouter l’huile d’olive et le basilic."
+   ]
+  },
+  {
+   "id": "puree-de-graines-de-tournesol",
+   "nom": "Purée de graines de tournesol",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Graines de tournesol",
+     "qte": 167,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Griller légèrement les graines de tournesol 5 min à sec, puis laisser tiédir.",
+    "Mixer à pleine puissance jusqu’à obtenir un beurre lisse (racler les parois de temps en temps).",
+    "Ajouter un peu d’eau si besoin et une pincée de sel.",
+    "Conserver dans un bocal hermétique."
+   ]
+  },
+  {
+   "id": "salsa-pucella",
+   "nom": "Salsa pucella",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Tomate",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Échalote",
+     "qte": 40,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 6,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Hacher les échalotes, le basilic et le persil.",
+    "Monder, épépiner et couper les tomates en petits dés.",
+    "Mélanger le tout avec l’huile, le citron, le sel et le poivre."
+   ]
+  },
+  {
+   "id": "bouillon-dos",
+   "nom": "Bouillon d’os",
+   "categorie": "Accompagnements",
+   "anti": true,
+   "prep": 15,
+   "cuisson": 720,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Os de bœuf ou de poulet",
+     "qte": 250,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Carotte",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Céleri",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Poireau",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Laurier",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.5,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Clou de girofle",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vinaigre de cidre",
+     "qte": 1.5,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Eau",
+     "qte": 1.5,
+     "unite": "L",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Blanchir les os 5 min s’ils sont crus.",
+    "Porter 3 L d’eau à frémissement.",
+    "Ajouter les os et tous les légumes coupés.",
+    "Mijoter 12 h à couvert à feu doux.",
+    "Retirer les os et filtrer le bouillon."
+   ]
+  },
+  {
+   "id": "salsa-matgica",
+   "nom": "Salsa Matgica",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 20,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Jaune d’œuf",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Oignon",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Anchois",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.75,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Cuire les jaunes d’œuf 5 min à l’eau salée puis les rafraîchir et les hacher.",
+    "Hacher l’ail, l’oignon, le persil, le basilic et les anchois.",
+    "Mélanger le tout avec l’huile et le citron ; saler et poivrer."
+   ]
+  },
+  {
+   "id": "vinaigrettus-matcitrus",
+   "nom": "Vinaigrettus Matcitrus",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Citron",
+     "qte": 4,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Jus d’orange",
+     "qte": 20,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 15,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Miel",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Moutarde",
+     "qte": 1,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Faire réduire d’un tiers le jus d’orange avec le miel (5 min).",
+    "Ajouter le jus des citrons.",
+    "Ajouter l’huile, le sel, le poivre, la moutarde et le basilic.",
+    "Mixer ; se conserve 8 jours au frais."
+   ]
+  },
+  {
+   "id": "vinaigrettus-tomatus",
+   "nom": "Vinaigrettus Tomatus",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 10,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Tomate",
+     "qte": 200,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Piment d’Espelette",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.25,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Ail",
+     "qte": 3,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vinaigre de vin rouge",
+     "qte": 3,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 15,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Monder les tomates (50 s dans l’eau bouillante), les épépiner et les couper.",
+    "Hacher l’ail.",
+    "Mixer tomates, ail, vinaigre, huile, piment, persil, sel et 3 càs d’eau."
+   ]
+  },
+  {
+   "id": "fondue-dechalotes",
+   "nom": "Fondue d’échalotes",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Échalote",
+     "qte": 125,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Vin rouge",
+     "qte": 5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Basilic",
+     "qte": 0.1,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 5,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Fond de veau corsé",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Émincer finement les échalotes.",
+    "Les faire fondre 20 min à feu doux dans l’huile d’olive.",
+    "Ajouter le vin rouge et cuire 10 min.",
+    "Ajouter le fond de veau et cuire 20 min à feu doux ; finir avec le basilic."
+   ]
+  },
+  {
+   "id": "sauce-matador",
+   "nom": "Sauce Matador",
+   "categorie": "Accompagnements",
+   "anti": false,
+   "prep": 15,
+   "cuisson": null,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Échalote",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Vin blanc",
+     "qte": 10,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Laurier",
+     "qte": 1.25,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Persil",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Thym",
+     "qte": 0.15,
+     "unite": "bouquet",
+     "prix": 0
+    },
+    {
+     "produit": "Fond de veau",
+     "qte": 17,
+     "unite": "cl",
+     "prix": 0
+    },
+    {
+     "produit": "Sauce tomate",
+     "qte": 0.75,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 1,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Émincer les échalotes.",
+    "Les porter à ébullition avec laurier, thym, citron et vin blanc.",
+    "Ajouter fond de veau, sauce tomate, sel et poivre ; cuire 8 min.",
+    "Filtrer et ajouter le persil."
+   ]
+  },
+  {
+   "id": "omelette-epinards-avocat-graines-de-cour",
+   "nom": "Omelette épinards, avocat & graines de courge",
+   "categorie": "Petit-déjeuner",
+   "anti": true,
+   "prep": 5,
+   "cuisson": 5,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Œuf",
+     "qte": 4,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 80,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Avocat",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de courge",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Curcuma",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Poivre",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Faire tomber les épinards 1 min dans l’huile d’olive.",
+    "Battre les œufs avec le curcuma, le sel et le poivre, verser sur les épinards.",
+    "Cuire 3 à 4 min à feu doux en ramenant les bords vers le centre.",
+    "Servir avec l’avocat tranché et les graines de courge."
+   ]
+  },
+  {
+   "id": "bowl-saumon-fume-avocat-patate-douce",
+   "nom": "Bowl saumon fumé, avocat & patate douce",
+   "categorie": "Petit-déjeuner",
+   "anti": true,
+   "prep": 5,
+   "cuisson": 10,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Saumon fumé",
+     "qte": 120,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Patate douce",
+     "qte": 240,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Avocat",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Épinards",
+     "qte": 60,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de sésame",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Aneth",
+     "qte": 0.2,
+     "unite": "bouquet",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Cuire la patate douce en dés 10 min à la vapeur (ou utiliser un reste de la veille).",
+    "Disposer dans un bol les épinards, la patate douce, l’avocat et le saumon.",
+    "Arroser de citron et d’huile d’olive, parsemer d’aneth et de sésame."
+   ]
+  },
+  {
+   "id": "yaourt-coco-fruits-rouges-graines-de-lin",
+   "nom": "Yaourt coco, fruits rouges & graines de lin",
+   "categorie": "Petit-déjeuner",
+   "anti": true,
+   "prep": 3,
+   "cuisson": 0,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Yaourt au lait de coco",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Myrtilles",
+     "qte": 120,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Framboises",
+     "qte": 80,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de lin",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Graines de chia",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Flocons de quinoa",
+     "qte": 40,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Moudre les graines de lin juste avant (mieux assimilées).",
+    "Verser le yaourt dans un bol et ajouter les fruits.",
+    "Parsemer de lin, chia, flocons de quinoa et cannelle."
+   ]
+  },
+  {
+   "id": "batonnets-de-legumes-houmous",
+   "nom": "Bâtonnets de légumes & houmous",
+   "categorie": "Snacks et goûters",
+   "anti": true,
+   "prep": 10,
+   "cuisson": 0,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Carotte",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Concombre",
+     "qte": 1,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Radis",
+     "qte": 8,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Pois chiches",
+     "qte": 120,
+     "unite": "g",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de sésame",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Citron",
+     "qte": 0.5,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Huile d’olive",
+     "qte": 2,
+     "unite": "càc",
+     "prix": 0
+    },
+    {
+     "produit": "Cumin",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    },
+    {
+     "produit": "Sel non raffiné",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Mixer pois chiches, purée de sésame, citron, huile, cumin et sel avec un peu d’eau.",
+    "Couper carotte, concombre et radis en bâtonnets.",
+    "Tremper les légumes dans le houmous."
+   ]
+  },
+  {
+   "id": "banane-puree-de-graines-de-tournesol",
+   "nom": "Banane & purée de graines de tournesol",
+   "categorie": "Snacks et goûters",
+   "anti": true,
+   "prep": 2,
+   "cuisson": 0,
+   "portions": 2,
+   "saison": "",
+   "prix": "",
+   "lien": "",
+   "ingredients": [
+    {
+     "produit": "Banane",
+     "qte": 2,
+     "unite": "pièce",
+     "prix": 0
+    },
+    {
+     "produit": "Purée de graines de tournesol",
+     "qte": 2,
+     "unite": "càs",
+     "prix": 0
+    },
+    {
+     "produit": "Cannelle",
+     "qte": 2,
+     "unite": "pincée",
+     "prix": 0
+    }
+   ],
+   "etapes": [
+    "Couper la banane en rondelles.",
+    "Napper de purée de graines de tournesol et saupoudrer de cannelle.",
+    "Idéal 30 à 60 min avant ou juste après le sport."
+   ]
+  }
+ ],
+ "parametres": {
+  "ingredients": [
+   "Abricot",
+   "Ail",
+   "Ananas",
+   "Anchois",
+   "Aneth",
+   "Aubergine",
+   "Avocat",
+   "Banane",
+   "Basilic",
+   "Betterave",
+   "Betterave cuite",
+   "Blanc d’œuf",
+   "Blanc de poulet",
+   "Bœuf (rumsteck, faux-filet, bavette ou haché)",
+   "Boisson de riz",
+   "Bouillon de légumes",
+   "Boulgour",
+   "Brocoli",
+   "Cacao",
+   "Camomille séchée",
+   "Cannelle",
+   "Carotte",
+   "Céleri",
+   "Cèpes",
+   "Champignons de Paris",
+   "Chocolat noir",
+   "Chou-fleur",
+   "Choucroute cuite",
+   "Ciboulette",
+   "Citron",
+   "Citronnelle",
+   "Clou de girofle",
+   "Comté",
+   "Concentré de tomate",
+   "Concombre",
+   "Coriandre",
+   "Courgette",
+   "Crème de coco",
+   "Crevettes",
+   "Cuisse de canard confite",
+   "Cuisse de poulet fermier",
+   "Cumin",
+   "Curcuma",
+   "Curcuma / gingembre",
+   "Date séchée",
+   "Eau",
+   "Échalote",
+   "Edamame",
+   "Épinards",
+   "Escalope de dinde",
+   "Farine de manioc",
+   "Farine de sarrasin",
+   "Fenouil",
+   "Feta",
+   "Figue",
+   "Figue séchée",
+   "Filet de merlan",
+   "Flocons de quinoa",
+   "Flocons de sarrasin",
+   "Fond d’artichaut",
+   "Fond de veau",
+   "Fond de veau corsé",
+   "Fraise",
+   "Framboises",
+   "Fromage râpé",
+   "Fruits de saison",
+   "Fumet de poisson",
+   "Gingembre en poudre",
+   "Gingembre frais",
+   "Glaçons",
+   "Graines de chia",
+   "Graines de courge",
+   "Graines de lin",
+   "Graines de sésame",
+   "Graines de tournesol",
+   "Grenade",
+   "Halloumi",
+   "Haricots blancs",
+   "Haricots rouges",
+   "Haricots verts",
+   "Herbes aromatiques (persil, thym, romarin, aneth)",
+   "Huile d’olive",
+   "Huile de coco",
+   "Huile de colza",
+   "Huile de sésame",
+   "Huile de tournesol",
+   "Jaune d’œuf",
+   "Jus d’orange",
+   "Jus de pois chiches",
+   "Lait d’épeautre",
+   "Lait de coco",
+   "Langoustine",
+   "Laurier",
+   "Lentilles",
+   "Magret de canard",
+   "Mandarine",
+   "Mangue",
+   "Maquereau",
+   "Maquereau fumé",
+   "Menthe",
+   "Menthe / origan",
+   "Menthe séchée",
+   "Miel",
+   "Moutarde",
+   "Mozzarella di bufala",
+   "Mûres",
+   "Myrtilles",
+   "Navet",
+   "Noix de coco râpée",
+   "Noix de muscade",
+   "Noix de Saint-Jacques",
+   "Œuf",
+   "Œufs durs",
+   "Oignon",
+   "Oignon blanc",
+   "Oignon ou poireau",
+   "Oignon rouge",
+   "Olives",
+   "Orange",
+   "Os de bœuf ou de poulet",
+   "Pain de petit épeautre",
+   "Pain de seigle au levain",
+   "Panais ou navet",
+   "Paprika",
+   "Patate douce",
+   "Pâte de crevettes",
+   "Pâte de curry rouge",
+   "Pâte de piment rouge",
+   "Pâtes de riz",
+   "Pêche",
+   "Persil",
+   "Piment d’Espelette",
+   "Piment de Cayenne",
+   "Piment de Cayenne séché",
+   "Piment rouge séché",
+   "Pistou",
+   "Poire",
+   "Poireau",
+   "Pois chiches",
+   "Pois chiches cuits",
+   "Poisson blanc (cabillaud, colin, lieu)",
+   "Poivre",
+   "Poivron rouge",
+   "Poivron vert",
+   "Pomme",
+   "Pomme de terre",
+   "Potiron",
+   "Poudre de maca",
+   "Poudre à lever",
+   "Purée de graines de tournesol",
+   "Purée de sésame",
+   "Radis",
+   "Raisins secs",
+   "Riz",
+   "Riz complet",
+   "Safran",
+   "Sardine",
+   "Sauce Bigarade",
+   "Sauce Nam Pla",
+   "Sauce Salsa Matgica",
+   "Sauce soja",
+   "Sauce soja sucrée",
+   "Sauce tomate",
+   "Saumon fumé",
+   "Sel non raffiné",
+   "Shiitakés",
+   "Sirop d’érable",
+   "Soupe",
+   "Steak haché",
+   "Tabasco",
+   "Tapenade d’olives",
+   "Thé vert",
+   "Thym",
+   "Tofu",
+   "Tomate",
+   "Tomates cerises",
+   "Tomates confites",
+   "Tomates pelées",
+   "Tomates séchées",
+   "Tortillas de maïs/riz",
+   "Vanille",
+   "Verveine",
+   "Viande hachée",
+   "Vin blanc",
+   "Vin rouge",
+   "Vinaigre de cidre",
+   "Vinaigre de riz",
+   "Vinaigre de vin rouge",
+   "Yaourt au lait de coco"
+  ],
+  "unites": [
+   "g",
+   "cl",
+   "pièce",
+   "càc",
+   "càs",
+   "pincée",
+   "bouquet",
+   "L"
+  ],
+  "categories": [
+   "Petit-déjeuner",
+   "Plats principaux",
+   "Accompagnements",
+   "Soupes et salades",
+   "Snacks et goûters",
+   "Desserts"
+  ],
+  "saisons": [
+   "Hiver",
+   "Printemps",
+   "Été",
+   "Automne"
+  ],
+  "prix": [
+   "€",
+   "€€",
+   "€€€"
+  ]
+ },
+ "planning": {
+  "1": {
+   "6": {
+    "pdj": [
+     {
+      "r": "omelette-epinards-avocat-graines-de-cour"
+     }
+    ],
+    "din": [
+     {
+      "r": "tartare-de-maquereau"
+     },
+     {
+      "r": "soupe-carotte-coco"
+     }
+    ],
+    "snk": [
+     {
+      "r": "myrtilles-mat-smoothie"
+     }
+    ]
+   },
+   "5": {
+    "din": [
+     {
+      "r": "poelee-aip-express-au-buf-legumes-dhiver"
+     }
+    ]
+   }
+  },
+  "2": {
+   "0": {
+    "pdj": [
+     {
+      "r": "bowl-saumon-fume-avocat-patate-douce"
+     }
+    ],
+    "dej": [
+     {
+      "r": "tajine-patates"
+     },
+     {
+      "r": "mat-sardines"
+     }
+    ],
+    "din": [
+     {
+      "r": "poisson-poireaux-et-courgette"
+     },
+     {
+      "r": "soupe-carotte-coco"
+     }
+    ],
+    "snk": [
+     {
+      "r": "batonnets-de-legumes-houmous"
+     }
+    ]
+   },
+   "1": {
+    "pdj": [
+     {
+      "r": "mat-pudding"
+     }
+    ],
+    "dej": [
+     {
+      "t": "Salade patates crevettes"
+     },
+     {
+      "r": "bouillon-dos"
+     }
+    ],
+    "din": [
+     {
+      "r": "mat-bouillon"
+     },
+     {
+      "r": "matgic-guacamole"
+     }
+    ],
+    "snk": [
+     {
+      "r": "banane-puree-de-graines-de-tournesol"
+     }
+    ]
+   },
+   "2": {
+    "pdj": [
+     {
+      "r": "omelette-epinards-avocat-graines-de-cour"
+     }
+    ],
+    "dej": [
+     {
+      "r": "mat-bouillon"
+     },
+     {
+      "r": "salade-betteraves"
+     }
+    ],
+    "din": [
+     {
+      "r": "maquereau-ses-droles-de-legumes"
+     },
+     {
+      "r": "brocoli-soupe"
+     }
+    ],
+    "snk": [
+     {
+      "r": "myrtilles-mat-smoothie"
+     }
+    ]
+   },
+   "3": {
+    "pdj": [
+     {
+      "r": "porridge"
+     }
+    ],
+    "dej": [
+     {
+      "r": "poulet-marine-brocoli-carotte-et-riz"
+     },
+     {
+      "r": "tartare-de-concombre"
+     }
+    ],
+    "din": [
+     {
+      "r": "bouillon-brocoli"
+     },
+     {
+      "r": "tartare-de-maquereau"
+     }
+    ],
+    "snk": [
+     {
+      "r": "batonnets-de-legumes-houmous"
+     }
+    ]
+   },
+   "4": {
+    "pdj": [
+     {
+      "r": "yaourt-coco-fruits-rouges-graines-de-lin"
+     }
+    ],
+    "dej": [
+     {
+      "r": "bouillon-brocoli"
+     },
+     {
+      "r": "crevettes-a-l-orange"
+     }
+    ],
+    "din": [
+     {
+      "r": "tajine-de-canard"
+     },
+     {
+      "r": "soupe-aux-choux"
+     }
+    ],
+    "snk": [
+     {
+      "r": "banane-puree-de-graines-de-tournesol"
+     }
+    ]
+   },
+   "5": {
+    "pdj": [
+     {
+      "r": "bowl-saumon-fume-avocat-patate-douce"
+     }
+    ],
+    "dej": [
+     {
+      "r": "salade-tiede-de-poisson-legumes-vapeur-c"
+     }
+    ],
+    "din": [
+     {
+      "r": "aubergines-farcies"
+     },
+     {
+      "r": "saint-jacques-poelees"
+     }
+    ],
+    "snk": [
+     {
+      "r": "mathe-glace-maison"
+     },
+     {
+      "r": "banane-puree-de-graines-de-tournesol"
+     }
+    ]
+   },
+   "6": {
+    "pdj": [
+     {
+      "r": "mat-pudding"
+     }
+    ],
+    "dej": [
+     {
+      "r": "magret-de-canard-sa-puree"
+     },
+     {
+      "r": "salade-betteraves"
+     }
+    ],
+    "din": [
+     {
+      "r": "soupe-potiron"
+     },
+     {
+      "r": "mat-sardines"
+     }
+    ],
+    "snk": [
+     {
+      "r": "myrtilles-mat-smoothie"
+     }
+    ]
+   }
+  },
+  "3": {
+   "0": {
+    "pdj": [
+     {
+      "r": "omelette-epinards-avocat-graines-de-cour"
+     }
+    ],
+    "dej": [
+     {
+      "r": "tajine-de-sardines"
+     },
+     {
+      "r": "bouillon-dos"
+     }
+    ],
+    "din": [
+     {
+      "r": "blanc-de-poulet-marine-au-sirop-derable-"
+     },
+     {
+      "r": "soupe-popeye"
+     }
+    ],
+    "snk": [
+     {
+      "r": "batonnets-de-legumes-houmous"
+     }
+    ]
+   },
+   "1": {
+    "pdj": [
+     {
+      "r": "yaourt-coco-fruits-rouges-graines-de-lin"
+     }
+    ],
+    "dej": [
+     {
+      "r": "blanc-de-poulet-marine-au-sirop-derable-"
+     },
+     {
+      "r": "salade-betteraves"
+     }
+    ],
+    "din": [
+     {
+      "r": "ragout-de-maquereau"
+     },
+     {
+      "r": "brocoli-soupe"
+     }
+    ],
+    "snk": [
+     {
+      "r": "banane-puree-de-graines-de-tournesol"
+     }
+    ]
+   },
+   "2": {
+    "pdj": [
+     {
+      "r": "bowl-saumon-fume-avocat-patate-douce"
+     }
+    ],
+    "dej": [
+     {
+      "r": "poulet-courgettes-lentilles-et-riz"
+     },
+     {
+      "r": "matgic-guacamole"
+     }
+    ],
+    "din": [
+     {
+      "r": "poisson-blanc-au-citron-puree-carotte-co"
+     },
+     {
+      "r": "soupe-carotte-coco"
+     }
+    ],
+    "snk": [
+     {
+      "r": "myrtilles-mat-smoothie"
+     }
+    ]
+   },
+   "3": {
+    "pdj": [
+     {
+      "r": "mat-pudding"
+     }
+    ],
+    "dej": [
+     {
+      "r": "poisson-blanc-au-citron-puree-carotte-co"
+     },
+     {
+      "r": "bouillon-dos"
+     }
+    ],
+    "din": [
+     {
+      "r": "tajine-de-poulet"
+     },
+     {
+      "r": "soupe-aux-choux"
+     }
+    ],
+    "snk": [
+     {
+      "r": "batonnets-de-legumes-houmous"
+     }
+    ]
+   },
+   "4": {
+    "pdj": [
+     {
+      "r": "omelette-epinards-avocat-graines-de-cour"
+     }
+    ],
+    "dej": [
+     {
+      "r": "tajine-de-poulet"
+     },
+     {
+      "r": "tartare-de-concombre"
+     }
+    ],
+    "din": [
+     {
+      "r": "maquereau-ses-droles-de-legumes"
+     },
+     {
+      "r": "soupe-betteraves"
+     }
+    ],
+    "snk": [
+     {
+      "r": "banane-puree-de-graines-de-tournesol"
+     }
+    ]
+   },
+   "5": {
+    "pdj": [
+     {
+      "r": "porridge"
+     }
+    ],
+    "dej": [
+     {
+      "t": "Salade patates crevettes"
+     }
+    ],
+    "din": [
+     {
+      "r": "epaule-dagneau"
+     },
+     {
+      "r": "soupe-potiron"
+     }
+    ],
+    "snk": [
+     {
+      "r": "mathe-glace-maison"
+     },
+     {
+      "r": "banane-puree-de-graines-de-tournesol"
+     }
+    ]
+   },
+   "6": {
+    "pdj": [
+     {
+      "r": "bowl-saumon-fume-avocat-patate-douce"
+     }
+    ],
+    "dej": [
+     {
+      "r": "epaule-dagneau"
+     },
+     {
+      "r": "salade-betteraves"
+     }
+    ],
+    "din": [
+     {
+      "r": "dinde-marinee-aux-herbes-puree-navet-car"
+     },
+     {
+      "r": "bouillon-dos"
+     }
+    ],
+    "snk": [
+     {
+      "r": "myrtilles-mat-smoothie"
+     }
+    ]
+   }
+  }
+ },
+ "modele": 3
+}
